@@ -4,7 +4,7 @@ Currently, GitHub Updater works with iThemes Sync, InfiniteWP, ManageWP, and Mai
 
 Please go the Remote Management tab of the Settings page and check which remote management service you wish to use. There may be a small amount of overhead related to using any of these services which may impact performance, but only for **admin** level users in the dashboard.
 
-[[https://github.com/afragen/github-updater/blob/master/assets/screenshot-3.png|alt=remote management]]
+[[https://github.com/afragen/github-updater/blob/master/wiki-assets/screenshot-3.png|alt=remote management]]
 
 ### RESTful Endpoints for Remote Management
 
