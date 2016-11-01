@@ -38,3 +38,40 @@ There must be a `GitHub Theme URI`, `Bitbucket Theme URI`, or `GitLab Theme URI`
  * GitHub Branch:    master
  */
 ~~~
+
+### Bitbucket Support
+
+Instead of the `GitHub Plugin URI` header you will need to use the `Bitbucket Plugin URI` header.
+
+Instead of the `GitHub Theme URI` header you will need to use the `Bitbucket Theme URI` header.
+
+The `Bitbucket Branch` header is supported for both plugins and themes.
+
+### GitLab Support
+
+Instead of the `GitHub Plugin URI` header you will need to use the `GitLab Plugin URI` header.
+
+Instead of the `GitHub Theme URI` header you will need to use the `GitLab Theme URI` header.
+
+The `GitLab Branch` header is supported for both plugins and themes.
+
+You must set a GitLab private token or a GitLab personal access token. 
+
+* Go to your GitLab Settings page under the Account tab. From here you can retrieve or reset your GitLab private token.
+* Go to your GitLab Profile Settings page under the Access Tokens tab. From here you can create a personal access token.
+
+### Optional Headers
+
+`GitHub Branch`, `Bitbucket Branch`, and `GitLab Branch` are available but not required.
+
+### Enterprise and Self-Hosted Support
+
+#### GitHub Enterprise Support
+
+Add the `GitHub Enterprise` header to the plugin or theme that is hosted on your GitHub self-hosted installation. The settings should be similar to `GitHub Enterprise: https://github.yourhost.com`.
+
+GitHub Enterprise **requires** authentication with either a personal access token or a repository-dependent access token.
+
+#### GitLab CE/Enterprise Support
+
+Add the `GitLab CE` or `GitLab Enterprise` header to the plugin or theme that is hosted on your GitLab self-hosted installation. The settings should be similar to `GitLab CE: https://gitlab.yourhost.com` or `GitLab Enterprise: https://gitlab.yourhost.com`.
