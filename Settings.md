@@ -13,7 +13,7 @@ Only private repositories that require some sort of additional authentication or
 
 #### GitHub Private Repositories
 
-[[https://github.com/afragen/github-updater/blob/master/wiki-assets/screenshot-1.png|alt=GitHub Settings tab]]
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-1.png|alt=GitHub Settings tab]]
 
 In order to specify a private repository you will need to obtain a [personal access token](https://github.com/settings/tokens/new). Once you have this, simply add the token in the GitHub Settings tab. If a plugin or theme will not work with your personal access token; add the appropriate access token in the Install tab.
 
@@ -21,7 +21,7 @@ Leave this empty if the plugin or theme is in a public repository. If your perso
 
 #### Bitbucket Private Repositories
 
-[[https://github.com/afragen/github-updater/blob/master/wiki-assets/screenshot-4.png|alt=Bitbucket Settings tab]]
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-4.png|alt=Bitbucket Settings tab]]
 
 Add your personal Bitbucket username and password in the Bitbucket Settings tab or in the Install tab. In order to authenticate with the Bitbucket API you will need to have at least `read` privileges for the Bitbucket private repository.
 
