@@ -1,9 +1,3 @@
----
-layout: default
-title: Home
-navigation_weight: 1
----
-
 [![Build Status](https://travis-ci.org/afragen/github-updater.svg?branch=develop)](https://travis-ci.org/afragen/github-updater)
 
 # GitHub Updater
