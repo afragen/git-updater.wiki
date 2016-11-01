@@ -1,15 +1,39 @@
+---
+layout: default
+title: Home
+navigation_weight: 1
+---
+
+[![Build Status](https://travis-ci.org/afragen/github-updater.svg?branch=develop)](https://travis-ci.org/afragen/github-updater)
+
 # GitHub Updater
+* Contributors: [Andy Fragen](https://github.com/afragen), [Gary Jones](https://github.com/GaryJones), [Seth Carstens](https://github.com/scarstens), [Mikael Lindqvist](https://github.com/limikael), [contributors](https://github.com/afragen/github-updater/graphs/contributors)
+* Tags: plugin, theme, update, updater, github, bitbucket, gitlab, remote install
+* Requires at least: 4.0
+* Requires PHP: 5.3
+* Tested up to: 4.7
+* Stable tag: master
+* Donate link: http://thefragens.com/github-updater-donate
+* License: GPLv2 or later
+* License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Contributors: afragen, garyj, [scarstens](https://github.com/scarstens), limikael
 
-Donate link: http://thefragens.com/github-updater-donate
+A simple plugin to enable automatic updates to your GitHub, Bitbucket, or GitLab hosted WordPress plugins, themes, and language packs. It also allows for the remote installation of plugins or themes.
 
 ## Description
 
-This plugin was designed to simply update any GitHub hosted WordPress plugin or theme. Currently, plugins or themes hosted on GitHub, Bitbucket, or GitLab are also supported. Additionally, self-hosted installations of 
-GitHub or GitLab are supported. It also allows for remote installation of plugins or themes into WordPress.
+This plugin was designed to simply update any GitHub hosted WordPress plugin or theme. Your plugin or theme **must** contain a header in the style.css header or in the plugin's header denoting the location on GitHub. The format is as follows.
 
-[Comprehensive information regarding GitHub Updater](https://afragen.github.io/github-updater) is available.
+`GitHub Plugin URI: afragen/github-updater`
+`GitHub Plugin URI: https://github.com/afragen/github-updater`
+
+or
+
+`GitHub Theme URI: afragen/test-child`
+`GitHub Theme URI: https://github.com/afragen/test-child`
+
+...where the above URI leads to the __owner/repository__ of your theme or plugin. The URI may be in the format
+`https://github.com/<owner>/<repo>` or the short format `<owner>/<repo>`. You do not need both. Only one Plugin or Theme URI is required. You **should not** include any extensions like `.git`.
 
 ## Slack
 
