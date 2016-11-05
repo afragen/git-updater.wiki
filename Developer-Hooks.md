@@ -23,7 +23,7 @@ There is a hook to bypass the `wp_remote_get` calls for repo meta, readme.txt, a
 add_filter( 'github_updater_run_at_scale', '__return_true' );
 ~~~
 
-There is a hook to enter into the _Refresh Transients_ path. I would be used in the following manner.
+There is a hook to enter into the _Refresh Transients_ path. It would be used in the following manner.
 
 ~~~php
 add_action( 'ghu_refresh_transients', 'my_function_when_transients_are_deleted' );
