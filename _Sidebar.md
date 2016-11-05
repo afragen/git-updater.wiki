@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[Installation|Installation]]
-* [[Setting|Settings]]
+* [[Settings|Settings]]
 * [[Usage|Usage]]
 * [[Versions and Branches|Versions-and-Branches]]
 * [[Language Packs|Language-Packs]]
