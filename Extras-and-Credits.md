@@ -21,7 +21,7 @@ GitHub Updater logo by [LogoMajestic](http://www.logomajestic.com).
 
 ## ChangeLog
 
-See [CHANGES.md](CHANGES.md). In your project create a `CHANGES.md` or `CHANGELOG.md` file.
+See [CHANGES.md](https://github.com/afragen/github-updater/blob/develop/CHANGES.md). In your project create a `CHANGES.md` or `CHANGELOG.md` file.
 
 ## Issues
 
