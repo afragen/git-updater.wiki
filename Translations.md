@@ -15,7 +15,7 @@ Please submit translation PRs to [GitHub Updater Translations](https://github.co
 * Arabic by [Hyyan Abo FAkher](https://github.com/hyyan)
 * Spanish by [Jose Miguel Bejarano](https://github.com/xDae)
 * German by
-    * [Connor Bär][https://github.com/connor-baer)
+    * [Connor Bär](https://github.com/connor-baer)
     * [Linus Metzler](https://github.com/limenet)
 * Romanian by [Corneliu Cirlan](https://github.com/corneliucirlan)
 * Japanese by [ishihara](https://github.com/1shiharat)
