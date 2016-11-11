@@ -1,5 +1,7 @@
 ## Settings
 
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-5.png|alt=GitHub Updater Settings tab]]
+
 ### Refreshing Cache
 
 Use the **Refresh Cache** button in the `GitHub Updater Settings Page` screen and all the transients will be deleted and the API will be queried again. This may cause timeout issues against the API, especially the GitHub API which only allows 60 unauthenticated calls per hour. Please set a Personal GitHub Access Token to avoid these timeouts.
