@@ -1,5 +1,9 @@
 ## Usage
 
+### Naming Conventions
+
+Folder/Directory slugs and plugin/theme slugs **must** be identical. Otherwise, updating, branch switching, etc. may not function correctly. GitHub Updater will make every effort to correct improper naming that may result from uploading zip files for installation. The only exception to this is using the [[Extended Naming option|Settings]] and this only works with plugins.
+
 ### Plugins 
 
 There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, or `GitLab Plugin URI` declaration in the plugin's header.
