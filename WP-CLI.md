@@ -20,6 +20,8 @@ wp theme github-updater-init
 wp theme github-updater-install <uri> [--field=<access_token>] [--bitbucket_private=<private>]
 ```
 
+After using `wp plugin github-updater-init` all the `wp plugin` subcommands will be available such as `wp plugin update`, etc.
+
 When using the `github-updater-install` subcommand the following optional parameters are needed to install private repositories.
 
 ## Installing Private Bitbucket Repositories
