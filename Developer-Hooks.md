@@ -14,6 +14,23 @@ add_filter( 'github_updater_set_options',
 	} );
 ~~~
 
+The following keys are available for the `'github_updater_set_options'` hook.
+
+~~~php
+array(
+	'bitbucket_username'      => 'my_bitbucket_username',
+	'bitbucket_password'      => 'my_bitbucket_read_only_password',
+	'branch_switch'           => '1',
+	'github_access_token'     => 'my_github_access_token',
+	'github_enterprise_token' => 'my_github_enterprise_access_token',
+	'gitlab_access_token'     => 'my_gitlab_access_token',
+	'gitlab_enterprise_token' => 'my_gitlab_enterprise_access_token',
+
+	'my-repo-slug'            => 'my-repo-slug_access_token', //for private GitHub or any GitLab repositories
+	'my-other-repo-slug'      => '1', //for private Bitbucket repositories 
+);
+~~~
+
 The second hook will simply make the Settings page unavailable.
 
 ~~~php
