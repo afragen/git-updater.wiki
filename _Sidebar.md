@@ -6,6 +6,7 @@
 * [[Language Packs|Language-Packs]]
 * [[Remote Installation|Remote-Installation]]
 * [[Remote Management|Remote-Management]]
+* [[WP-CLI Support|WP-CLI]]
 * [[Messages|Messages]]
 * [[WordPress.org Directory|WordPress.org-Directory]]
 * [[Developer Hooks|Developer-Hooks]]
