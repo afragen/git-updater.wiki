@@ -32,7 +32,3 @@ For private Bitbucket repositories set `--bitbucket_private=true`.
 
 For private GitHub or GitLab repositories you can set an access token by using `--field=my_super_secret_token`.
 
-## Error Messages
-
-Error messages are not displayed. If the installation fails, the only way to know is that the plugin or theme is not installed. It is likely that there is a syntax error probably with a private repository. 
-
