@@ -12,8 +12,8 @@ wp help theme install-git
 The syntax for the subcommands is as follows.
 
 ```
-wp plugin install-git <uri> [--branch=<branch_name] [--field=<access_token>] [--bitbucket-private=<boolean>]
-wp theme install-git <uri> [--branch=<branch_name] [--field=<access_token>] [--bitbucket-private=<boolean>]
+wp plugin install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--bitbucket-private=<boolean>]
+wp theme install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--bitbucket-private=<boolean>]
 ```
 
 When using the `install-git ` subcommand the following optional parameters are needed to install different branches or private repositories.
@@ -22,7 +22,7 @@ When using the `install-git ` subcommand the following optional parameters are n
 To install a specific brach, set the option `--branch=develop` or whatever the branch name is. The default is `master`.
 
 ### Installing Private GitHub or GitLab Repositories
-For private GitHub or GitLab repositories you can set an access token by using `--field=my_super_secret_token`.
+For private GitHub or GitLab repositories you can set an access token by using `--token=my_super_secret_token`.
 
 ### Installing Private Bitbucket Repositories
 For private Bitbucket repositories set `--bitbucket-private=true`.
