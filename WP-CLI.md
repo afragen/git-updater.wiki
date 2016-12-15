@@ -12,11 +12,11 @@ wp help theme install-git
 The syntax for the subcommands is as follows.
 
 ```
-wp plugin install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--bitbucket-private=<boolean>]
-wp theme install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--bitbucket-private=<boolean>]
+wp plugin install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--bitbucket-private] [--github] [--bitbucket] [--gitlab]
+wp theme install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--bitbucket-private] [--github] [--bitbucket] [--gitlab]
 ```
 
-When using the `install-git ` subcommand the following optional parameters are needed to install different branches or private repositories.
+When using the `install-git ` subcommand the following optional parameters are needed to install different branches, private repositories, or from self-hosted git installations.
 
 ### Installing Branches
 To install a specific brach, set the option `--branch=develop` or whatever the branch name is. The default is `master`.
@@ -25,7 +25,16 @@ To install a specific brach, set the option `--branch=develop` or whatever the b
 For private GitHub or GitLab repositories you can set an access token by using `--token=my_super_secret_token`.
 
 ### Installing Private Bitbucket Repositories
-For private Bitbucket repositories set `--bitbucket-private=true`.
+For private Bitbucket repositories set `--bitbucket-private`.
+
+## Installing from Self-Hosted Git Installations
+For self-hosted git installations such as self-hosted GitHub or self-hosted GitLab, you must set the appropriate parameter. These parameters are optional for repositories on GitHub.com, Bitbucket.org, or GitLab.com .
+
+```
+--github
+--bitbucket
+--gitlab
+```
 
 ## GitHub Updater Commands
 
@@ -51,4 +60,3 @@ Using this command will delete the GitHub Updater cache. Transients will have to
 ### `wp github-updater reset_api_key`
 
 Using this command will reset the GitHub Updater REST API key that is used for the RESTful endpoint. After reset, the new RESTful endpoint will be displayed.
-
