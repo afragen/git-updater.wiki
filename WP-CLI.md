@@ -50,13 +50,13 @@ The following subcommands are available.
 
 ```
 wp github-updater cache <delete>
-wp github-updater reset_api_key
+wp github-updater reset-api-key
 ```
 
 ### `wp github-updater cache <delete>`
 
 Using this command will delete the GitHub Updater cache. Transients will have to be reset at next load. Currently the only subcommand you can pass to `wp github-updater cache` is `wp github-updater cache delete`.
 
-### `wp github-updater reset_api_key`
+### `wp github-updater reset-api-key`
 
 Using this command will reset the GitHub Updater REST API key that is used for the RESTful endpoint. After reset, the new RESTful endpoint will be displayed.
