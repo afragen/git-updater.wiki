@@ -4,6 +4,19 @@
 
 Folder/Directory slugs and plugin/theme slugs **must** be identical. Otherwise, updating, branch switching, etc. may not function correctly. GitHub Updater will make every effort to correct improper naming that may result from uploading zip files for installation. The only exception to this is using the [[Extended Naming option|Settings]] and this only works with plugins.
 
+#### Example for naming conventions
+
+As an example, if the repository for plugin you want to install and update with the GitHub Updater is located at `https://github.com/user/good-plugin`, its directory and file structure should look something like this:
+
+    ├── good-plugin.php
+    ├── readme.txt
+    ├── includes
+    |    ├── ...
+    |    └── queries.php
+    ├── ...
+    └── ...
+
+
 ### Plugins 
 
 There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, or `GitLab Plugin URI` declaration in the plugin's header.
