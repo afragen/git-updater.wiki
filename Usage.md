@@ -10,6 +10,8 @@ As an example, if the repository for plugin you want to install and update with 
 
     ├── good-plugin.php
     ├── readme.txt
+    ├── README.md
+    ├── CHANGES.md
     ├── includes
     |    ├── ...
     |    └── queries.php
