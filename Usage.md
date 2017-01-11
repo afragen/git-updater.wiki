@@ -2,7 +2,9 @@
 
 ### Naming Conventions
 
-Folder/Directory slugs and plugin/theme slugs **must** be identical. Otherwise, updating, branch switching, etc. may not function correctly. GitHub Updater will make every effort to correct improper naming that may result from uploading zip files for installation. The only exception to this is using the [[Extended Naming option|Settings]] and this only works with plugins.
+Folder/Directory slugs and plugin/theme slugs **must** be identical. Otherwise, updating, branch switching, etc. may not function correctly. GitHub Updater will make every effort to correct improper naming that may result from uploading zip files for installation, though this will only happen during an update. The only exception to this is using the [[Extended Naming option|Settings]] and this only works with plugins.
+
+By convention, the main plugin file or theme `style.css` file may not be in a subfolder. It must be in the root of the directory.
 
 #### Example for naming conventions
 
