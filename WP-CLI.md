@@ -1,7 +1,5 @@
 ## WP-CLI Support
 
-_WP-CLI support is currently under development and testing._
-
 GitHub Updater creates subcommands under the `wp plugin` and `wp theme` commands. The information on the subcommands can be found from the following commands.
 
 ```
