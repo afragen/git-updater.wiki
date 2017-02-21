@@ -2,20 +2,26 @@
 
 GitHub Updater reads the `Version` headers from both the local file and the remote file. For an update to show as available the remote version number **must** be greater than the local version number. It is **required** to have a `Version` header in your main plugin file or your theme's `style.css` file. It is better to use [Semantic Versioning](http://semver.org).
 
-If you tag releases the version number of the tag must be the same as in the file inside of the tag. Otherwise a circle of updating may ensue. You do not have to tag releases; but if you do the tagged version will be downloaded preferentially. Please refer to the sections below on branches and tags.
-
-When testing I find it simpler to decrease the version number in the local file rather than continually push updates with version number increments or new tags.
+By default, GitHub Updater will pull from the `HEAD` the `master` branch. It will use these file versions for comparison purposes. However, you can also tell GitHub Updater to use tags or alternate branches instead of the default.
 
 ## Tagging
 
-If the branch header, i.e. `GitHub Branch` or `Bitbucket Branch`, is not specified (or is set to `master`), then the latest tag will be used. GitHub Updater will preferentially use a tag over a branch in this instance.
+GitHub Updater recognizes tagged releases. If tags are present, GitHub Updater compares the most recent tag name against the current local `Version` header. If the local `Version` is lower, Github Updater will update to the most recent tagged release. It is important that the `Version` header in your main plugin file or your theme's `style.css` file match the tag name in a tagged release. Otherwise a circle of updating may ensue.
+
+When testing I find it simpler to decrease the version number in the local file rather than continually push updates with version number increments or new tags.
 
 ## Branch Support
 
-To specify a branch that you would like to use for updating, just add a branch header.  If you develop on `master` and are pushing tags, GitHub Updater will update to the newest tag. If there are no tags or the specified branch is not `master` GitHub Updater will use the specified branch for updating.
+By default, GitHub Updater uses the `master` branch and tagged releases take priority over `HEAD`. However, you can change this behavior to test other branches in one of two ways.
+
+### Method 1 (recommended): Branch Switching via WordPress Admin
+
+In the GitHub Updater Settings there is a setting to enable branch switching for plugins and themes. When checked there will be a new ability from the Plugins and Themes pages to switch between branches.
+
+Switching to the current branch will reinstall the current branch.
+
+### Method 2: Branch Header
+
+If the branch header, i.e. `GitHub Branch` or `Bitbucket Branch`, is specified, then GitHub Updater will use the specified branch for updates and version checks. GitHub Updater ignores tags unless the source branch is `master`. For example, `GitHub Branch: develop` will always use the `HEAD` of `develop`. Tags will be ignored even if they are present because the branch is not `master`.
 
 The default state is either `GitHub Branch: master` or nothing at all. They are equivalent.
-
-If you want to update against branch of your repository other than `master` and have that branch push updates out to users make sure you specify the testing branch in a header, i.e. `GitHub Branch: develop`. When you want users to update against the release branch just have them manually change the header to `GitHub Branch: master` or remove it completely. Tags will be ignored when a branch other than `master` is specified. In this case I would suggest semantic version numbering similar to the following, `<major>.<minor>.<patch>.<development>`.
-
-In the GitHub Updater Settings there is a setting to enable branch switching for plugins and themes. When checked there will be a new ability from the Plugins and Themes pages to switch between branches. Switching to the current branch will reinstall the current branch.
