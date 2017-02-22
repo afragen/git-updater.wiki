@@ -89,10 +89,12 @@ You must set a GitLab private token or a GitLab personal access token.
 
 #### GitHub Enterprise Support
 
-Add the `GitHub Enterprise` header to the plugin or theme that is hosted on your GitHub self-hosted installation. The settings should be similar to `GitHub Enterprise: https://github.yourhost.com`.
+Use the full URI in your `GitHub Plugin URI` header or `GitHub Theme URI` header for a self-hosted installation. 
+The settings should be similar to `GitHub Plugin URI: https://github.yourhost.com/me/my-plugin-repo`.
 
 GitHub Enterprise **requires** authentication with either a personal access token or a repository-dependent access token.
 
 #### GitLab CE/Enterprise Support
 
-Add the `GitLab CE` or `GitLab Enterprise` header to the plugin or theme that is hosted on your GitLab self-hosted installation. The settings should be similar to `GitLab CE: https://gitlab.yourhost.com` or `GitLab Enterprise: https://gitlab.yourhost.com`.
+Use the full URI in your `GitLab Plugin URI` or `GitLab Theme URI` header for a self-hosted installation.
+The settings should be similar to `GitLab Plugin URI: https://gitlab.yourhost.com/me/my-plugin-repo`.
