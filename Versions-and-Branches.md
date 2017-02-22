@@ -2,11 +2,11 @@
 
 GitHub Updater reads the `Version` headers from both the local file and the remote file. For an update to show as available the remote version number **must** be greater than the local version number. It is **required** to have a `Version` header in your main plugin file or your theme's `style.css` file. It is better to use [Semantic Versioning](http://semver.org).
 
-By default, GitHub Updater will pull from the `HEAD` the `master` branch. It will use these file versions for comparison purposes. However, you can also tell GitHub Updater to use tags or alternate branches instead of the default.
+By default, GitHub Updater will pull from the `HEAD` of the `master` branch. It will use these file versions for comparison purposes. However, you can also tell GitHub Updater to use tags or alternate branches instead of the default.
 
 ## Tagging
 
-GitHub Updater recognizes tagged releases. If tags are present, GitHub Updater compares the most recent tag name against the current local `Version` header. If the local `Version` is lower, Github Updater will update to the most recent tagged release. It is important that the `Version` header in your main plugin file or your theme's `style.css` file match the tag name in a tagged release. Otherwise a circle of updating may ensue.
+GitHub Updater recognizes tagged releases. If tags are present, GitHub Updater compares the most recent tag against the current local `Version` header. If the local `Version` is lower, Github Updater will update to the most recent tagged release. It is important that the `Version` header in your main plugin file or your theme's `style.css` file match the tag name in a tagged release. Otherwise a circle of updating may ensue.
 
 When testing I find it simpler to decrease the version number in the local file rather than continually push updates with version number increments or new tags.
 
