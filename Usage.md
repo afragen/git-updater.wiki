@@ -99,8 +99,10 @@ GitHub Enterprise **requires** authentication with either a personal access toke
 Use the full URI in your `GitLab Plugin URI` or `GitLab Theme URI` header for a self-hosted installation.
 The settings should be similar to `GitLab Plugin URI: https://gitlab.yourhost.com/me/my-plugin-repo`.
 
-#### Bitbucket Server Support (not quite working)
+#### Bitbucket Enterprise Support (not quite working)
 
 Use the full URI in your `Bitbucket Plugin URI` or `Bitbucket Theme URI` for a self-hosted installation. The settings should be similar to `Bitbucket Plugin URI: https://bitbucket.org/me/my-plugin-repo`.
 
-You will need your Bitbucket Server installation to have the [stash-archive](https://bitbucket.org/atlassian/stash-archive) plugin installed.
+You will need your Bitbucket Enterprise installation to have the [stash-archive](https://bitbucket.org/atlassian/stash-archive) plugin installed.
+
+Bitbucket Enterprise repos are all private.
