@@ -101,7 +101,7 @@ The settings should be similar to `GitLab Plugin URI: https://gitlab.yourhost.co
 
 #### Bitbucket Enterprise Support (not quite working)
 
-Use the full URI in your `Bitbucket Plugin URI` or `Bitbucket Theme URI` for a self-hosted installation. The settings should be similar to `Bitbucket Plugin URI: https://bitbucket.org/me/my-plugin-repo`.
+Use the full URI in your `Bitbucket Plugin URI` or `Bitbucket Theme URI` for a self-hosted installation. The settings should be similar to `Bitbucket Plugin URI: https://bitbucket.yourhost.com/me/my-plugin-repo`.
 
 You will need your Bitbucket Enterprise installation to have the [stash-archive](https://bitbucket.org/atlassian/stash-archive) plugin installed.
 
