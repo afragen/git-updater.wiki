@@ -37,11 +37,11 @@ Do not include your username or password in the plugin or theme URI.
 
 There are two **optional** headers for setting minimum requirements for both WordPress and PHP.
 
-Use `Requires WP:` to set the minimum required version of WordPress needed for your plugin or theme. eg. `Requires WP: 4.0`
+Use `Requires WP:` to set the minimum required version of WordPress needed for your plugin or theme. eg. `Requires WP: 4.4`
 
 Use `Requires PHP:` to set the minimum required version of PHP needed for your plugin or theme. eg. `Requires PHP: 5.3`
 
-At the moment the default values are **WordPress 4.0** and **PHP 5.3**
+At the moment the default values are **WordPress 4.4** and **PHP 5.3**
 
 ### Release Assets
 
