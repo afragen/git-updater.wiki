@@ -1,4 +1,4 @@
-## Enterprise and Self-Hosted Support
+##  Self-Hosted/Enterprise Support
 
 ### GitHub Enterprise Support
 
