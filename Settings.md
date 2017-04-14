@@ -8,10 +8,17 @@ Use the **Refresh Cache** button in the `GitHub Updater Settings Page` screen an
 
 Be careful about refreshing the browser window after this as you may be continually deleting the transients and hitting the API. 
 
+### Settings Tabs for Git Hosts
+
+Settings tabs for all git hosts are created dynamically. By default you will have the general `GitHub Updater` and `GitHub` tabs. This is because the `GitHub Updater` tab is for general settings and since this plugin has the appropriate `GitHub Plugin URI` header the `GitHub` tab displays. 
+
+If you have appropriately configured plugins or themes for Bitbucket or GitLab, then those tabs will also display. You will be able to add/change your credentials here.
+
+Your correctly configured plugins and themes will display in their respective tabs.
+
 ### Private Repositories
 
 Only private repositories that require some sort of additional authentication or acknowledgment will show up in the Settings page.
-
 
 #### GitHub Private Repositories
 
