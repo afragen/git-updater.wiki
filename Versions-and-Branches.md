@@ -25,3 +25,5 @@ Switching to the current branch will reinstall the current branch.
 If the branch header, i.e. `GitHub Branch` or `Bitbucket Branch`, is specified, then GitHub Updater will use the specified branch for updates and version checks. GitHub Updater ignores tags unless the source branch is `master`. For example, `GitHub Branch: develop` will always use the `HEAD` of `develop`. Tags will be ignored even if they are present because the branch is not `master`.
 
 The default state is either `GitHub Branch: master` or nothing at all. They are equivalent.
+
+GitHub Updater gets it current branch information from the branch header. If there is no branch header, GitHub Updater will always report back the current branch as master.
