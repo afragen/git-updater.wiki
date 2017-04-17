@@ -18,16 +18,18 @@ The following keys are available for the `'github_updater_set_options'` hook.
 
 ~~~php
 array(
-	'bitbucket_username'      => 'my_bitbucket_username',
-	'bitbucket_password'      => 'my_bitbucket_read_only_password',
-	'branch_switch'           => '1',
-	'github_access_token'     => 'my_github_access_token',
-	'github_enterprise_token' => 'my_github_enterprise_access_token',
-	'gitlab_access_token'     => 'my_gitlab_access_token',
-	'gitlab_enterprise_token' => 'my_gitlab_enterprise_access_token',
+	'bitbucket_username'        => 'my_bitbucket_username',
+	'bitbucket_password'        => 'my_bitbucket_read_only_password',
+        'bitbucket_server_username' => 'my_bitbucket_server_username',
+        'bitbucket_server_password' => 'my_bitbucket_server_password',
+	'branch_switch'             => '1',
+	'github_access_token'       => 'my_github_access_token',
+	'github_enterprise_token'   => 'my_github_enterprise_access_token',
+	'gitlab_access_token'       => 'my_gitlab_access_token',
+	'gitlab_enterprise_token'   => 'my_gitlab_enterprise_access_token',
 
-	'my-repo-slug'            => 'my-repo-slug_access_token', //for private GitHub or any GitLab repositories
-	'my-other-repo-slug'      => '1', //for private Bitbucket repositories 
+	'my-repo-slug'              => 'my-repo-slug_access_token', //for private GitHub or any GitLab repositories
+	'my-other-repo-slug'        => '1', //for private Bitbucket repositories 
 );
 ~~~
 
@@ -43,7 +45,7 @@ There is a hook to bypass the `wp_remote_get` calls for repo meta, readme.txt, a
 add_filter( 'github_updater_run_at_scale', '__return_true' );
 ~~~
 
-There is a hook to enter into the _Refresh Transients_ path. It would be used in the following manner.
+There is a hook to enter into the _Refresh Cache_ path. It would be used in the following manner.
 
 ~~~php
 add_action( 'ghu_refresh_transients', 'my_function_when_transients_are_deleted' );
