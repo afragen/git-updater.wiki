@@ -6,6 +6,8 @@ Folder/Directory slugs and plugin/theme slugs **must** be identical. Otherwise, 
 
 By convention, the main plugin file or theme `style.css` file may not be in a subfolder. It must be in the root of the directory.
 
+No two slugs may be identical. This also means a plugin slug and a theme slug cannot be identical.
+
 #### Example for naming conventions
 
 As an example, if the repository for plugin you want to install and update with the GitHub Updater is located at `https://github.com/user/good-plugin`, its directory and file structure should look something like this:
