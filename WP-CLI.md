@@ -58,3 +58,17 @@ Using this command will delete the GitHub Updater cache. Transients will have to
 ### `wp github-updater reset-api-key`
 
 Using this command will reset the GitHub Updater REST API key that is used for the RESTful endpoint. After reset, the new RESTful endpoint will be displayed.
+
+## Adding Credentials to GitHub Updater
+If you want to set up a site completely using WP-CLI, you might need to add credentials. The proper key/value pairings are in [[Developer Hooks]].
+
+Here's the wp-cli code used to install from a Bitbucket private repo:
+
+### Install & Activate the GitHub Updater plugin
+`wp plugin install https://github.com/afragen/github-updater/archive/master.zip --activate`
+
+### Set the username and password Options for the Bitbucket Account
+`wp option update github_updater '{"bitbucket_username":"my-username","bitbucket_password":"my-password"}' --format=json`
+
+### Install & Activate theme from Bitbucket Private Repo
+`wp theme install-git https://bitbucket.org/my-username/my-theme --bitbucket-private`
