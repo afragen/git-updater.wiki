@@ -30,7 +30,7 @@ Using git, browse to your `/wp-content/plugins/` directory and clone this reposi
 
 Then go to your Plugins screen and click __Activate__.
 
-### Install GitHub Updater as a Must Use Plugin (optional)
+### Install [GitHub Updater](https://github.com/afragen/github-updater) from GitHub
 
 1. Choose a method from above for installation.
 1. **DO NOT** activate!
