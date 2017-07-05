@@ -66,6 +66,9 @@ Branch switching will not be available for repositories using release assets to 
 
 **You must tag your releases to use this feature.**
 
+**Important Note**  
+GitHub serves release assets from Amazon Web Services. Unfortunately, AWS sets a link expiration time of only 5 minutes. This means that if your update fails, select _Refresh Cache_ in the Settings and then update. This value is not able to be modified as other security checks will fail.
+
 ### Extended Naming
 
 There's a hidden preference to use extended naming for plugin directories. Extended Naming follows the convention `<git>-<owner>-<repo>`. The normal method is to name the plugin directory `<repo>`. Unfortunately there may be a _potential_ conflict with a WP.org plugin. This preference mitigates that potential conflict. If you switch between normal and extended naming you might have to reactivate your plugins.
