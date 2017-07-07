@@ -1,4 +1,5 @@
 * [[Home|Home]]
+* [[Quickstart Tutorial|Quickstart]]
 * [[Installation|Installation]]
 * [[Settings|Settings]]
 * [[Usage|Usage]]
