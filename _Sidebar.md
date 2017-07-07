@@ -6,7 +6,7 @@
 * [[Versions and Branches|Versions-and-Branches]]
 * [[Language Packs|Language-Packs]]
 * [[Remote Installation|Remote-Installation]]
-* [[Remote Management|Remote-Management]]
+* [[Remote Management / RESTful Endpoints|Remote-Management---RESTful-Endpoints]]
 * [[WP-CLI Support|WP-CLI]]
 * [[Messages|Messages]]
 * [[WordPress.org Directory|WordPress.org-Directory]]
