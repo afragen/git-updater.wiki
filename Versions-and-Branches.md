@@ -12,18 +12,16 @@ When testing I find it simpler to decrease the version number in the local file 
 
 ## Branch Support
 
-By default, GitHub Updater uses the `master` branch and tagged releases take priority over `HEAD`. However, you can change this behavior to test other branches in one of two ways.
+By default, GitHub Updater uses the `master` branch and tagged releases take priority over `HEAD`. However, you can change this behavior to test other branches.
 
-### Method 1 (recommended): Branch Switching via WordPress Admin
+### Branch Switching via WordPress Admin
 
 In the GitHub Updater Settings there is a setting to enable branch switching for plugins and themes. When checked there will be a new ability from the Plugins and Themes pages to switch between branches.
 
 Switching to the current branch will reinstall the current branch.
 
-### Method 2: Branch Header
+GitHub Updater gets it current branch information from one of two methods, a branch switch or an install.
 
-If the branch header, i.e. `GitHub Branch` or `Bitbucket Branch`, is specified, then GitHub Updater will use the specified branch for updates and version checks. GitHub Updater ignores tags unless the source branch is `master`. For example, `GitHub Branch: develop` will always use the `HEAD` of `develop`. Tags will be ignored even if they are present because the branch is not `master`.
+GitHub Updater will use the specified branch for updates and version checks. GitHub Updater ignores tags unless the source branch is `master`. For example, branch `develop` will always use the `HEAD` of `develop`. Tags will be ignored even if they are present because the branch is not `master`.
 
-The default state is either `GitHub Branch: master` or nothing at all. They are equivalent.
-
-GitHub Updater gets it current branch information from the branch header. If there is no branch header, GitHub Updater will always report back the current branch as master.
+The default state is `master`.
