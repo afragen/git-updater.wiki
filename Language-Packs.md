@@ -8,6 +8,6 @@ Example, `GitHub Languages: https://github.com/afragen/github-updater-translatio
 
 In order to create your Language Pack repository. You will need to install and use the [Language Pack Maker](https://github.com/afragen/github-updater-language-pack-maker). You will need to follow those directions to create a properly formatted language pack repository. All translation files must be in branch `master`.
 
-See [GitHub Updater Translations](https://github.com/afragen/github-updater-translations) as an example. I have set `.gitignore` to hide the `vendor` directory.
+See [GitHub Updater Translations](https://github.com/afragen/github-updater-translations) as an example.
 
 Many thanks to [Ulrich Pogson](https://github.com/grappler).
