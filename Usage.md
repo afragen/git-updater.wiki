@@ -39,7 +39,6 @@ There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, or `GitLab Plugin U
  * Domain Path:       /languages
  * Text Domain:       github-updater
  * GitHub Plugin URI: https://github.com/afragen/github-updater
- * GitHub Branch:     master
  * GitHub Languages:  https://github.com/afragen/github-updater-translations
  */
 ~~~
@@ -58,7 +57,6 @@ There must be a `GitHub Theme URI`, `Bitbucket Theme URI`, or `GitLab Theme URI`
  * Template:         twentytwelve
  * Template Version: 1.0.0
  * GitHub Theme URI: https://github.com/afragen/test-child
- * GitHub Branch:    master
  */
 ~~~
 
@@ -68,22 +66,13 @@ Instead of the `GitHub Plugin URI` header you will need to use the `Bitbucket Pl
 
 Instead of the `GitHub Theme URI` header you will need to use the `Bitbucket Theme URI` header.
 
-The `Bitbucket Branch` header is supported for both plugins and themes.
-
 ### GitLab Support
 
 Instead of the `GitHub Plugin URI` header you will need to use the `GitLab Plugin URI` header.
 
 Instead of the `GitHub Theme URI` header you will need to use the `GitLab Theme URI` header.
 
-The `GitLab Branch` header is supported for both plugins and themes.
-
 You must set a GitLab private token or a GitLab personal access token. 
 
 * Go to your GitLab Settings page under the Account tab. From here you can retrieve or reset your GitLab private token.
 * Go to your GitLab Profile Settings page under the Access Tokens tab. From here you can create a personal access token.
-
-### Optional Headers
-
-`GitHub Branch`, `Bitbucket Branch`, and `GitLab Branch` are available but not required.
-
