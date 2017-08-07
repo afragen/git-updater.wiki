@@ -2,14 +2,14 @@ This plugin is [not allowed in the wp.org repo](https://github.com/afragen/githu
 
 ## Hosting Plugin in WP.org Directory
 
-If you develop your plugin on GitHub and it also resides in the WP.org repo, the plugin will preferentially pull updates from WP.org if branch is `master`. If the current branch is anything other than `master` then the update will pull from GitHub or other git server.
+If you develop your plugin or theme on GitHub and it also resides in the WP.org repo, the plugin or theme will preferentially pull updates from WP.org if branch is `master`. If the current branch is anything other than `master` then the update will pull from GitHub or other git server.
 
 The same applies for Bitbucket or GitLab hosted plugins.
 
 ## Overriding WP.org Directory Updates
 
-Rarely there is a plugin on the WP.org directory that has an _identical_ plugin slug to a plugin you are developing. Under normal circumstances if the version number of the plugin on WP.org is higher; GitHub Updater will update from the higher version number. This will cause your plugin to be overwritten by the plugin on WP.org.
+Rarely there is a plugin or theme on the WP.org directory that has an _identical_ slug to a plugin or theme you are developing. Under normal circumstances if the version number of the plugin on WP.org is higher; GitHub Updater will update from the higher version number. This will cause your plugin or theme to be overwritten by the plugin or theme on WP.org.
 
-There's a hidden preference to override WP.org for plugin updating. This preference mitigates that potential conflict.
+There's a hidden preference to override WP.org for updating. This preference mitigates that potential conflict.
 
 To set _Override Dot Org_ add `define( 'GITHUB_UPDATER_OVERRIDE_DOT_ORG', true );` in your `wp-config.php` or your theme's `functions.php`.
