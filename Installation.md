@@ -4,6 +4,13 @@
 
 Run the composer command: ```composer require afragen/github-updater```
 
+### `wp` command-line utility
+
+[`WP-CLI`](http://wp-cli.org/) is the official command-line interface for WordPress. You can install `github-updater` with it like this:
+
+```
+wp plugin install --activate https://github.com/afragen/github-updater/archive/master.zip
+```
 
 ### Upload
 
