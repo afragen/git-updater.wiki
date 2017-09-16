@@ -1,4 +1,5 @@
 * [[Home|Home]]
+* [[General Usage|General Usage]]
 * [[Installation|Installation]]
 * [[Settings|Settings]]
 * [[Usage|Usage]]
