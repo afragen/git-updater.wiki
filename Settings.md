@@ -66,5 +66,3 @@ Branch switching will not be available for repositories using release assets to 
 
 **You must tag your releases to use this feature.**
 
-**Important Note**  
-GitHub serves release assets from Amazon Web Services. Unfortunately, AWS sets a link expiration time of only 5 minutes. This means that if your update fails, select _Refresh Cache_ in the Settings and then update. This value is not able to be modified as other security checks will fail.
