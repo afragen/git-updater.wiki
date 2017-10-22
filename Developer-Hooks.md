@@ -39,7 +39,7 @@ The second hook will simply make the Settings page unavailable.
 add_filter( 'github_updater_hide_settings', '__return_true' );
 ~~~
 
-There is a hook to bypass the WP-Cron API calls and return to the traditional method of sequentially polling APIs during the page load. This filter will automatically be set to `true` if `defined( 'DISABLE_WP_CRON', true )` is set. It is also useful to help debug API calls. Add the following hook to enable.
+There is a hook to bypass the WP-Cron API calls and return to the traditional method of sequentially polling APIs during the page load. It is also useful to help debug API calls or if your WP-Cron is having problems. Add the following hook to enable.
 
 ~~~php
 add_filter( 'github_updater_disable_wpcron', '__return_true' );
