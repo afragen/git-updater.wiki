@@ -5,15 +5,17 @@ Background processing may cause the GitHub Updater Settings subtabs to show your
 
 [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-7.png|alt=background processing in process]]
 
-
 When background processing is complete, these cosmetic issues will disappear.
 
 [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-8.png|alt=background processing complete]]
 
+## Force Processing
 
 If you want to force the background processing to initiate you can use either of the following commands.
 * From wp-cli run the command `wp cron event run --due-now`
 * From the browser run `http://mysite.com/wp-cron.php`
+
+## Revert To Foreground Processing
 
 If you wish to use foreground processing, the original method, you can add the following filter hook.
 ```php
