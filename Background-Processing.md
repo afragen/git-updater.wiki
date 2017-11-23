@@ -9,7 +9,7 @@ When background processing is complete, these cosmetic issues will disappear.
 
 [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-8.png|alt=background processing complete]]
 
-## Force Processing
+## Force Background Processing
 
 If you want to force the background processing to initiate you can use either of the following commands.
 * From wp-cli run the command `wp cron event run --due-now`
