@@ -11,7 +11,7 @@ When background processing is complete, these cosmetic issues will disappear.
 
 ## Force Background Processing
 
-If you want to force the background processing to initiate you can use either of the following commands.
+If you want to force the background processing to initiate you can use either of the following methods.
 * From wp-cli run the command `wp cron event run --due-now`
 * From the browser run `http://mysite.com/wp-cron.php`
 
