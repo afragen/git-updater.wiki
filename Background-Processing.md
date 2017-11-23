@@ -1,5 +1,3 @@
-# Background Processing
-
 GitHub Updater uses background processing of API calls as of version 7.0.0. It does this by passing off the API calls into WP-Cron for processing. This means that either WP-Cron must be active or you must have cPanel set up to run an actual cron job that calls `wp-cron.php` or the wp-cli equivalent of `wp cron event run --due-now`.
 
 Background processing may cause the GitHub Updater Settings subtabs to show your repositories as _broken_ with red warning icons <insert red warning icon> and will display fields or checkboxes to add repository specific tokens or Bitbucket private checkboxes. These are only cosmetic issues. These will display until the background update process is complete and can be ignored. If there is really an issue you will see an warning notice.
