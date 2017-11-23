@@ -3,6 +3,7 @@
 * [[Installation|Installation]]
 * [[Settings|Settings]]
 * [[Usage|Usage]]
+* [[Background Processing|Background-Processing]]
 * [[Self-Hosted or Enterprise Installations|Self-Hosted-or-Enterprise-Installations]]
 * [[Versions and Branches|Versions-and-Branches]]
 * [[Language Packs|Language-Packs]]
