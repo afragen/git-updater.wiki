@@ -17,7 +17,7 @@ If you want to force background processing to initiate you can use either of the
 
 ## Revert To Foreground Processing
 
-If you want to force foreground processing, the original method, you can add the following filter hook.
+If you want to force foreground processing, the original method, you can add the following filter hook to your functions.php file.
 ```php
 add_filter( 'github_updater_disable_wpcron', '__return_true' );
 ```
