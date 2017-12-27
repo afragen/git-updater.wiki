@@ -20,8 +20,8 @@ The following keys are available for the `'github_updater_set_options'` hook.
 array(
 	'bitbucket_username'        => 'my_bitbucket_username',
 	'bitbucket_password'        => 'my_bitbucket_read_only_password',
-    'bitbucket_server_username' => 'my_bitbucket_server_username',
-    'bitbucket_server_password' => 'my_bitbucket_server_password',
+        'bitbucket_server_username' => 'my_bitbucket_server_username',
+        'bitbucket_server_password' => 'my_bitbucket_server_password',
 	'branch_switch'             => '1',
 	'github_access_token'       => 'my_github_access_token',
 	'github_enterprise_token'   => 'my_github_enterprise_access_token',
