@@ -74,5 +74,15 @@ Instead of the `GitHub Theme URI` header you will need to use the `GitLab Theme 
 
 You must set a GitLab private token or a GitLab personal access token. 
 
-* Go to your GitLab Settings page under the Account tab. From here you can retrieve or reset your GitLab private token.
+* Go to your GitLab Settings page under the Account tab. From here you can retrieve or reset your GitLab access token.
 * Go to your GitLab Profile Settings page under the Access Tokens tab. From here you can create a personal access token.
+
+### Gitea Support
+
+Instead of the `GitHub Plugin URI` header you will need to use the `Gitea Plugin URI` header.
+
+Instead of the `GitHub Theme URI` header you will need to use the `Gitea Theme URI` header.
+
+You must set a Gitea access token. 
+
+* Go to your Gitea Settings page under the Account tab. From here you can retrieve or reset your GitLab access token.
