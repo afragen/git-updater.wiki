@@ -2,11 +2,11 @@ GitHub Updater uses background processing of API calls as of version 7.0.0. It d
 
 Background processing may cause the GitHub Updater Settings subtabs to show your repositories as _broken_ with an orange warning icon [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-9.png|alt=orange warning icon]] and will display fields or checkboxes to add repository specific tokens or Bitbucket private checkboxes. These are only cosmetic issues. These will display until the background update process is complete and can be ignored. If there is really an issue you will see a warning notice. A tooltip on the icon will explain it's meaning.
 
-[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-7.png|alt=background processing in process]]
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-10.png|alt=background processing in process]]
 
 When background processing is complete, these cosmetic issues will disappear.
 
-[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-8.png|alt=background processing complete]]
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-11.png|alt=background processing complete]]
 
 ## Force Background Processing
 
