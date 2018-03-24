@@ -27,6 +27,7 @@ array(
 	'github_enterprise_token'   => 'my_github_enterprise_access_token',
 	'gitlab_access_token'       => 'my_gitlab_access_token',
 	'gitlab_enterprise_token'   => 'my_gitlab_enterprise_access_token',
+	'gitea_access_token'        => 'my_gitea_access_token',
 
 	'my-repo-slug'              => 'my-repo-slug_access_token', //for private GitHub or any GitLab repositories
 	'my-other-repo-slug'        => '1', //for private Bitbucket repositories 
