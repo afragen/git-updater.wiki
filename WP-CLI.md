@@ -28,12 +28,13 @@ For private GitHub or GitLab repositories you can set an access token by using `
 For private Bitbucket repositories set `--bitbucket-private`.
 
 ## Installing from Self-Hosted Git Installations
-For self-hosted git installations such as self-hosted GitHub or self-hosted GitLab, you must set the appropriate parameter. These parameters are optional for repositories on GitHub.com, Bitbucket.org, or GitLab.com .
+For self-hosted git installations such as self-hosted GitHub or self-hosted GitLab, you must set the appropriate parameter. These parameters are optional for repositories on GitHub.com, Bitbucket.org, GitLab.com or Gitea.
 
 ```
 --github
 --bitbucket
 --gitlab
+--gitea
 ```
 
 ## GitHub Updater Commands
