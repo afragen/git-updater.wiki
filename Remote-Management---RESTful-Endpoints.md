@@ -23,7 +23,7 @@ Now, if we would use `curl` to access the url exactly like it appears on the Rem
     $ curl "http://localhost/wordpress/wp-admin/admin-ajax.php?action=github-updater-update&key=76bb2b7c819c36ee37292b6978a4ad61"
     {
         "message": "No plugin or theme specified for update.",
-        "error": true
+        "success": false
     }
 
 This error message is given because GitHub Updater requires us to specify either a theme or a plugin that we wish to update. This is specified using the `theme` or `plugin` attributes, and the theme or plugin is identified by its slug. Let's try to update a plugin:
