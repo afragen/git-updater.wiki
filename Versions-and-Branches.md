@@ -20,6 +20,8 @@ By default, GitHub Updater uses the `master` branch and tagged releases take pri
 
 In the GitHub Updater Settings there is a setting to enable branch switching for plugins and themes. When checked there will be a new ability from the Plugins and Themes pages to switch between branches.
 
+On Multi-site installs, the branch switcher is available via the Superadmin Themes page. On Single Site installs and for non-superuser multisite user, the user needs to click on the individual theme to get its info card for the branch switching options.  
+
 Switching to the current branch will reinstall the current branch.
 
 GitHub Updater gets it current branch information from one of two methods, a branch switch or an install.
