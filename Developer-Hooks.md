@@ -2,7 +2,7 @@
 
 There are 2 added filter hooks specifically for developers wanting to distribute private themes/plugins to clients without the client having to interact with the Settings page.
 
-The first allows the developer to set any option(s) including access tokens for a specific plugin or theme. The anonymous function must return key/value pairs where the key is the option name or plugin/theme repo slug and the value is the token. You could set the GitHub Access Token in a similar fashion where the key is `'github_access_token'`. The filter hook `'github_updater_token_distribution'` has been deprecated. Please use the following hook.
+The first allows the developer to set any option(s) including access tokens for a specific plugin or theme. The anonymous function must return key/value pairs where the key is the option name or plugin/theme repo slug and the value is the token. You could set the GitHub Access Token in a similar fashion where the key is `github_access_token`. The filter hook `github_updater_token_distribution` has been deprecated. Please use the following hook.
 
 ~~~php
 add_filter( 'github_updater_set_options',
@@ -34,7 +34,7 @@ array(
 );
 ~~~
 
-The second hook will simply make the Settings page unavailable.
+The filter hook `github_updater_hide_settings` will simply make the Settings page unavailable.
 
 ~~~php
 add_filter( 'github_updater_hide_settings', '__return_true' );
@@ -46,14 +46,58 @@ There is a hook to bypass the WP-Cron API calls and return to the traditional me
 add_filter( 'github_updater_disable_wpcron', '__return_true' );
 ~~~
 
+A filter hook into `API::exit_no_update()` so that the user can always check for a new update via the following hook.
+
+~~~php
+add_filter( 'ghu_always_fetch_update', '__return_true' );
+~~~
+
 There is a hook to bypass the `wp_remote_get` calls for repo meta, readme.txt, and changelogs. These data provide for a richer experience in _View details_. If you are running GitHub Updater at scale you will certain get more performance by omitting these API calls. Add the following hook to enable. This is likely less relevant with the transition to using WP-Cron for API calls.
 
 ~~~php
 add_filter( 'github_updater_run_at_scale', '__return_true' );
 ~~~
 
-There is a hook to enter into the _Refresh Cache_ path. It would be used in the following manner.
+A filter hook `github_updater_add_admin_pages` to add additional pages to where GitHub Updater runs.
+
+This filters the parameter `$admin_pages` whose default is the following and should return a merged array.
+
+~~~php
+$admin_pages = [
+			'plugins.php',
+			'plugin-install.php',
+			'themes.php',
+			'theme-install.php',
+			'update-core.php',
+			'update.php',
+			'options-general.php',
+			'options.php',
+			'settings.php',
+			'edit.php',
+			'admin-ajax.php',
+		];
+~~~
+
+The filter hook `github_updater_add_settings_tabs` filters the main parameter `$tabs` and allows the addition of other tabs to the GitHub Updater Settings page. This is how the _Install Plugin_, _Install Theme_, and _Remote Management_ tabs are added. It should return a merged array.
+
+The filter hook `github_updater_add_settings_subtabs` filters the main `GitHub Updater` subtab to allow for API subtabs. It should return a merged array.
+
+The filter hook `github_updater_add_repo_setting_field` provides a hook to add in specific settings for each supported API. It should return an array.
+
+The filter hook `github_updater_save_redirect` provides for a way to redirect back to the calling subtab during a _save_ event. It should return a merged array.
+
+The action hook `ghu_refresh_transients` is used to enter into the _Refresh Cache_ path. It would be used in the following manner.
 
 ~~~php
 add_action( 'ghu_refresh_transients', 'my_function_when_transients_are_deleted' );
 ~~~
+
+The action hook `github_updater_install_settings_fields` provides for a hook to add fields for the `Install Plugins` and `Install Themes` API specific dropdown menu.
+
+The action hook `github_updater_pre_rest_process_request` allows for an action to occur within `Rest_Update::process_request()`.
+
+The action hook `github_updater_add_admin_page` adds data to a designated Settings page.
+
+The action hook `github_updater_add_settings` adds data to API specific settings pages.
+
+The action hook `github_updater_update_settings` adds ability to save options in add-in classes.
