@@ -8,7 +8,9 @@ By default, GitHub Updater will pull from the `HEAD` of the `master` branch. It 
 
 This applies to the `master` branch only.
 
-GitHub Updater recognizes tagged releases. If tags are present, GitHub Updater compares the most recent remote version against the current local `Version` header. If the local `Version` is lower, Github Updater will update to the most recent tagged release. It is important that the `Version` header in your main plugin file or your theme's `style.css` file match the tag name in a tagged release. Otherwise a circle of updating may ensue.
+GitHub Updater recognizes tagged releases. If tags are present, GitHub Updater uses the most current tagged release as the download link for updates.
+
+It is important that the `Version` header in your main plugin file or your theme's `style.css` file match the tag name in a tagged release. What happens when your plugin/theme shows an update, the update will come from the current tag. If you don’t consistently tag your releases, once you start, the download may not be as current as `master`. The results may not be what you expect and a circle of updating may ensue. 
 
 When testing I find it simpler to decrease the version number in the local file rather than continually push updates with version number increments or new tags.
 
