@@ -71,7 +71,7 @@ Here's the wp-cli code used to install from a Bitbucket private repo:
 `wp plugin install https://github.com/afragen/github-updater/archive/master.zip --activate`
 
 ### Set the username and password Options for the Bitbucket Account
-`wp option update github_updater '{"bitbucket_username":"my-username","bitbucket_password":"my-password"}' --format=json`
+`wp site option update github_updater '{"bitbucket_username":"my-username","bitbucket_password":"my-password"}' --format=json`
 
 ### Install & Activate theme from Bitbucket Private Repo
 `wp theme install-git https://bitbucket.org/my-username/my-theme --bitbucket-private`
