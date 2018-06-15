@@ -39,4 +39,4 @@ When first downloading and installing a plugin from GitHub you might have to do 
 
 Pull requests are welcome. Please fork and submit pull requests against the `develop` branch.
 
-Lovingly crafted with [PhpStorm](https://www.jetbrains.com/phpstorm/)
+Lovingly crafted with [PhpStorm](https://www.jetbrains.com/phpstorm/) and/or [VS Code](https://code.visualstudio.com/)
