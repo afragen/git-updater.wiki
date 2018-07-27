@@ -4,7 +4,7 @@ This plugin is [not allowed in the wp.org repo](https://github.com/afragen/githu
 
 If you develop your plugin or theme on GitHub and it also resides in the WP.org repo, the plugin or theme will preferentially pull updates from WP.org if branch is `master`. If the current branch is anything other than `master` then the update will pull from GitHub or other git server.
 
-This presumed that the repository slug and the WP.org slug are identical. 
+This presumes that the repository slug and the WP.org slug are identical. 
 
 The same applies for Bitbucket, GitLab or other git server hosted plugins.
 
