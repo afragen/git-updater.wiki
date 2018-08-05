@@ -1,8 +1,8 @@
 GitHub Updater uses background processing of API calls as of version 7.0.0. It does this by passing off the API calls into WP-Cron for processing. This means that either WP-Cron must be active or you must have cPanel set up to run an actual cron job that calls `wp-cron.php` or the wp-cli equivalent of `wp cron event run --due-now`.
 
-Background processing may cause the GitHub Updater Settings subtabs to show your repositories as _broken_ with an orange warning icon [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-9.png|alt=orange warning icon]] and will display fields or checkboxes to add repository specific tokens or Bitbucket private checkboxes. It may also cause the Settings subtabs to fail to display until some of the repositories are processed. These are only cosmetic issues. These will display until the background update process is complete and can be ignored. If there is really an issue you will see a warning notice. A tooltip on the icon will explain it's meaning. Simply wait for a minute or so and refresh the page.
+Background processing may cause the GitHub Updater Settings subtabs to show your repositories as _broken_ with an orange warning icon [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-6.png|alt=red warning icon]] and will display fields or checkboxes to add repository specific tokens or Bitbucket private checkboxes. It may also cause the Settings subtabs to fail to display until some of the repositories are processed. These are only cosmetic issues. These will display until the background update process is complete and can be ignored. If there is really an issue you will see a warning notice. A tooltip on the icon will explain it's meaning. Simply wait for a minute or so and refresh the page.
 
-[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-10.png|alt=background processing in process]]
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-12.png|alt=background processing in process]]
 
 When background processing is complete, these cosmetic issues will disappear.
 
