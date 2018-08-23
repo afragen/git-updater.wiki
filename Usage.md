@@ -25,13 +25,13 @@ As an example, if the repository for plugin you want to install and update with 
 
 ### Plugins 
 
-There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, or `GitLab Plugin URI` declaration in the plugin's header.
+There must be a `GitHub Plugin URI`, `BitBucket Plugin URI`, or `GitLab Plugin URI` declaration in the plugin's header.
 
 ~~~php
 /**
  * Plugin Name:       GitHub Updater
  * Plugin URI:        https://github.com/afragen/github-updater
- * Description:       A plugin to automatically update GitHub, Bitbucket or GitLab hosted plugins and themes. It also allows for remote installation of plugins or themes into WordPress.
+ * Description:       A plugin to automatically update GitHub, BitBucket or GitLab hosted plugins and themes. It also allows for remote installation of plugins or themes into WordPress.
  * Version:           1.0.0
  * Author:            Andy Fragen
  * License:           GNU General Public License v2
@@ -45,7 +45,7 @@ There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, or `GitLab Plugin U
 
 ### Themes
 
-There must be a `GitHub Theme URI`, `Bitbucket Theme URI`, or `GitLab Theme URI` declaration in the `style.css` file. When initially adding a theme, the directory **must** be identical to the repo name.
+There must be a `GitHub Theme URI`, `BitBucket Theme URI`, or `GitLab Theme URI` declaration in the `style.css` file. When initially adding a theme, the directory **must** be identical to the repo name.
 
 ~~~php
 /**
@@ -60,11 +60,11 @@ There must be a `GitHub Theme URI`, `Bitbucket Theme URI`, or `GitLab Theme URI`
  */
 ~~~
 
-### Bitbucket Support
+### BitBucket Support
 
-Instead of the `GitHub Plugin URI` header you will need to use the `Bitbucket Plugin URI` header.
+Instead of the `GitHub Plugin URI` header you will need to use the `BitBucket Plugin URI` header.
 
-Instead of the `GitHub Theme URI` header you will need to use the `Bitbucket Theme URI` header.
+Instead of the `GitHub Theme URI` header you will need to use the `BitBucket Theme URI` header.
 
 ### GitLab Support
 
