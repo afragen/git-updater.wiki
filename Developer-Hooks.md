@@ -74,7 +74,6 @@ $admin_pages = [
 			'options.php',
 			'settings.php',
 			'edit.php',
-			'admin-ajax.php',
 		];
 ~~~
 
@@ -85,6 +84,17 @@ The filter hook `github_updater_add_settings_subtabs` filters the main `GitHub U
 The filter hook `github_updater_add_repo_setting_field` provides a hook to add in specific settings for each supported API. It should return an array.
 
 The filter hook `github_updater_save_redirect` provides for a way to redirect back to the calling subtab during a _save_ event. It should return a merged array.
+
+The filter hook `github_updater_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
+
+~~~php
+add_filter( 'github_updater_override_dot_org', function() {
+    return [ 
+        'the-events-calendar-category-colors/the-events-calendar-category-colors.php', //plugin format
+        'my-popular-theme' // theme slug
+    ];
+});
+~~~
 
 The action hook `ghu_refresh_transients` is used to enter into the _Refresh Cache_ path. It would be used in the following manner.
 
