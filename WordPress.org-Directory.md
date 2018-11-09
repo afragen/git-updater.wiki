@@ -14,7 +14,7 @@ Rarely there is a plugin or theme on the WP.org directory that has an _identical
 
 There's a filter hook to set which plugins or themes should override WP.org for updating. This filter hook mitigates that potential conflict.
 
-The filter hook `github_updater_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org.
+The filter hook `github_updater_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
 
 ~~~php
 add_filter( 'github_updater_override_dot_org', function() {
