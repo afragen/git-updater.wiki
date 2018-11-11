@@ -25,7 +25,7 @@ As an example, if the repository for plugin you want to install and update with 
 
 ### Plugins 
 
-There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, or `GitLab Plugin URI` declaration in the plugin's header.
+There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, `GitLab Plugin URI`, or `Gitea Plugin URI` declaration in the plugin's header.
 
 ~~~php
 /**
@@ -45,7 +45,7 @@ There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, or `GitLab Plugin U
 
 ### Themes
 
-There must be a `GitHub Theme URI`, `Bitbucket Theme URI`, or `GitLab Theme URI` declaration in the `style.css` file. When initially adding a theme, the directory **must** be identical to the repo name.
+There must be a `GitHub Theme URI`, `Bitbucket Theme URI`, `GitLab Theme URI`, or `Gitea Theme URI` declaration in the `style.css` file. When initially adding a theme, the directory **must** be identical to the repo name.
 
 ~~~php
 /**
