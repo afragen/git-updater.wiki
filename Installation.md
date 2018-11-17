@@ -14,14 +14,14 @@ wp plugin install --activate https://github.com/afragen/github-updater/archive/m
 
 ### Upload
 
-1. Download the latest [tagged archive](https://github.com/afragen/github-updater/releases) (choose the "zip" option).
+1. Download the [latest archive](https://github.com/afragen/github-updater/releases/latest).
 2. Go to the __Plugins -> Add New__ screen and click the __Upload__ tab.
 3. Upload the zipped archive directly.
 4. Go to the Plugins screen and click __Activate__.
 
 ### Manual
 
-1. Download the latest [tagged archive](https://github.com/afragen/github-updater/releases) (choose the "zip" option).
+1. Download the [latest archive](https://github.com/afragen/github-updater/releases/latest).
 2. Copy the folder to your `/wp-content/plugins/` directory.
 3. Go to the Plugins screen and click __Activate__.
 
