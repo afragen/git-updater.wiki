@@ -21,7 +21,7 @@ wp plugin install --activate https://github.com/afragen/github-updater/archive/m
 
 ### Manual
 
-1. Download the [latest archive](https://github.com/afragen/github-updater/releases/latest).
+1. Download the [latest archive](https://github.com/afragen/github-updater/releases/latest) and unzip.
 2. Copy the folder to your `/wp-content/plugins/` directory.
 3. Go to the Plugins screen and click __Activate__.
 
