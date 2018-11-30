@@ -4,21 +4,19 @@
 
 ### Refreshing Cache
 
-Use the **Refresh Cache** button in the `GitHub Updater Settings Page` screen and all the transients will be deleted and the API will be queried again. This may cause timeout issues against the API, especially the GitHub API which only allows 60 unauthenticated calls per hour. Please set a Personal GitHub Access Token to avoid these timeouts.
-
-Be careful about refreshing the browser window after this as you may be continually deleting the transients and hitting the API. 
+Use the **Refresh Cache** button in the `GitHub Updater Settings Page` screen and all the cached data will be deleted and the API will be queried again. This may cause timeout issues against the API, especially the GitHub API which only allows 60 unauthenticated calls per hour. Please set a Personal GitHub Access Token to avoid these timeouts.
 
 ### Settings Tabs for Git Hosts
 
 Settings tabs for all git hosts are created dynamically. By default you will have the general `GitHub Updater` and `GitHub` tabs. This is because the `GitHub Updater` tab is for general settings and since this plugin has the appropriate `GitHub Plugin URI` header the `GitHub` tab displays. 
 
-If you have appropriately configured plugins or themes for Bitbucket or GitLab, then those tabs will also display. You will be able to add/change your credentials here.
+If you have appropriately configured plugins or themes for Bitbucket, GitLab, or Gitea then those tabs will also display. You will be able to add/change your credentials here.
 
 Your correctly configured plugins and themes will display in their respective tabs.
 
 ### Private Repositories
 
-Only private repositories that require some sort of additional authentication or acknowledgment will show up in the Settings page.
+Private repositories that require some sort of additional authentication or acknowledgment will show up in the Settings page.
 
 #### GitHub Private Repositories
 
@@ -46,7 +44,7 @@ There are two **optional** headers for setting minimum requirements for both Wor
 
 Use `Requires WP:` to set the minimum required version of WordPress needed for your plugin or theme. eg. `Requires WP: 4.4`
 
-Use `Requires PHP:` to set the minimum required version of PHP needed for your plugin or theme. eg. `Requires PHP: 5.3`
+Use `Requires PHP:` to set the minimum required version of PHP needed for your plugin or theme. eg. `Requires PHP: 5.6`
 
 At the moment the default values are **WordPress 4.4** and **PHP 5.6**
 
