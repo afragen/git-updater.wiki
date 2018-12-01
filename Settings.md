@@ -54,7 +54,7 @@ An **optional header** is available for use if your plugin or theme requires upd
 
 Use `Release Asset:`. eg., `Release Asset: true`.
 
-Your release asset filename is generated automatically and **must** have the following format or there will be an update error.
+Your release asset filename is generated automatically and **must** have the following format or there may be an update error.
 
 Example, `$repo-$tag.zip` where `$repo` is the repository slug and `$tag` is the newest release tag, example `test-plugin-0.7.3.zip`.
 
