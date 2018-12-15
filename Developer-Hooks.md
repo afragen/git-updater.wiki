@@ -106,6 +106,8 @@ The action hook `github_updater_install_settings_fields` provides for a hook to 
 
 The action hook `github_updater_pre_rest_process_request` allows for an action to occur within `Rest_Update::process_request()`.
 
+The action hook `github_updater_post_rest_process_request` allows for an action to occur just before the termination of `Rest_Update::process_request()`. 
+
 The action hook `github_updater_add_admin_page` adds data to a designated Settings page.
 
 The action hook `github_updater_add_settings` adds data to API specific settings pages.
