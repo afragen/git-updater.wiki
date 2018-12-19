@@ -96,6 +96,8 @@ add_filter( 'github_updater_override_dot_org', function() {
 });
 ~~~
 
+The filter hook `github_updater_set_rollback_package` allows the developer to specify a ZipFile URL to be used as a rollback package. It passes the `$repo` and rollback tag, which is a branch name or tag, and returns a download link.
+
 The action hook `ghu_refresh_transients` is used to enter into the _Refresh Cache_ path. It would be used in the following manner.
 
 ~~~php
