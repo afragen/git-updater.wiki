@@ -8,6 +8,8 @@ By convention, the main plugin file or theme `style.css` file may not be in a su
 
 No two slugs may be identical. This also means a plugin slug and a theme slug cannot be identical.
 
+You must not use a `.` in the name of your repository as this will be interpreted by the parsing as a filename extension.
+
 #### Example for naming conventions
 
 As an example, if the repository for plugin you want to install and update with the GitHub Updater is located at `https://github.com/user/good-plugin`, its directory and file structure should look something like this:
