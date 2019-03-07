@@ -96,7 +96,7 @@ add_filter( 'github_updater_override_dot_org', function() {
 });
 ~~~
 
-The filter hook `github_updater_set_rollback_package` allows the developer to specify a ZipFile URL to be used as a rollback package. It passes the `$repo` and rollback tag, which is a branch name or tag, and returns a download link.
+The filter hook `github_updater_post_construct_download_link` allows the developer to specify a ZipFile URL to be used as a rollback package. It passes the `$repo` and rollback tag, which is a branch name or tag, and returns a download link.
 
 The filter hook `github_updater_remote_is_newer` allows the developer to utilize their own version comparison. It passes the `$newer` variable, a boolean, and the `$repo` which is an object containing the repository data. You must return a boolean.
 
