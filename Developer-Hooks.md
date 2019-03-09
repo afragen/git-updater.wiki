@@ -106,7 +106,7 @@ add_filter( 'github_updater_remote_is_newer', function( $newer, $repo ) {
 }, 10, 2 );
 ~~~
 
-The filter hook `GitHub_updater_repo_cache_timeout` allows for a per repository override of the default cache timeout of 12 hours. The filter should return the timeout value with `strtotime()`, ie, a Unix timestamp.
+The filter hook `GitHub_updater_repo_cache_timeout` allows for a per repository override of the default cache timeout of 12 hours. It passes `$timeout` (a Unix timestamp), `$id` (the data identifier), `$response` (the data to be stored), and `$repo` (the repo name or null). The filter should return the `$timeout`.
 
 The action hook `ghu_refresh_transients` is used to enter into the _Refresh Cache_ path. It would be used in the following manner.
 
