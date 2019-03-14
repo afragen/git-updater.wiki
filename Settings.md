@@ -30,7 +30,7 @@ Leave this empty if the plugin or theme is in a public repository. If your perso
 
 [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-4.png|alt=Bitbucket Settings tab]]
 
-Add your personal Bitbucket username and password in the Bitbucket Settings tab or in the Install tab. In order to authenticate with the Bitbucket API you will need to have at least `read` privileges for the Bitbucket private repository.
+Add your personal Bitbucket username and [application password](https://confluence.atlassian.com/bitbucket/app-passwords-828781300.html) in the Bitbucket Settings tab or in the Install tab. In order to authenticate with the Bitbucket API you will need to have at least `read` privileges for the Bitbucket private repository.
 
 In order to specify a private repository you will need to check the box next to the repository name in the Settings tab.
 
@@ -63,4 +63,3 @@ There is support for [GitLab Build Artifacts](https://gitlab.com/help/user/proje
 Branch switching will not be available for repositories using release assets to update.
 
 **You must tag your releases to use this feature.**
-
