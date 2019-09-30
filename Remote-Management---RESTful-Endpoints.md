@@ -1,5 +1,11 @@
 ## Remote Management Services
 
+I have written the [Git Bulk Updater](https://github.com/afragen/git-bulk-updater) plugin to provide a simple, consistent method of remote site management. It will not tell you whether or not the plugin or theme has an update pending. What it will do is provide a simple method of remotely updating/reinstalling your plugins or themes using a similar method to branch switching. If you have any issues with any of the remote management services listed below, I encourage you to try this method.
+
+The **Git Bulk Updater** uses JSON files that are automatically created and downloaded to your computer when you click the **Make JSON file** button.
+
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-14.png|alt=make JSON file]]
+
 Currently, GitHub Updater works with iThemes Sync, InfiniteWP, ManageWP, and MainWP. If you desire support for another remote management service please invite the developer of that service to engage in discussion here. I am more that amenable to supporting any service. I will need some testing and support to add support for additional services.
 
 Please go the Remote Management tab of the Settings page and check which remote management service you wish to use. There may be a small amount of overhead related to using any of these services which may impact performance, but only for **admin** level users in the dashboard. This impact has been lessen with the use of WP-Cron and background updating.
