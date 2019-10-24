@@ -25,7 +25,7 @@ wp plugin install --activate https://github.com/afragen/github-updater/archive/m
 2. Copy the `github-updater` folder to your `/wp-content/plugins/` directory.
 3. Go to the Plugins screen and click __Activate__.
 
-Check out the Codex for more information about [installing plugins manually](http://codex.wordpress.org/Managing_Plugins#Manual_Plugin_Installation).
+Check out the Codex for more information about [installing plugins manually](https://wordpress.org/support/article/managing-plugins/#manual-upload-via-wordpress-admin).
 
 ### Git
 
