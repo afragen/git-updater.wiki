@@ -6,6 +6,8 @@
 
 Use the **Refresh Cache** button in the `GitHub Updater Settings Page` screen and all the cached data will be deleted and the API will be queried again. This may cause timeout issues against the API, especially the GitHub API which only allows 60 unauthenticated calls per hour. Please set a Personal GitHub Access Token to avoid these timeouts.
 
+Under normal circumstances, the cache expires and is refreshed every 12 hours.
+
 ### Settings Tabs for Git Hosts
 
 Settings tabs for all git hosts are created dynamically. By default you will have the general `GitHub Updater` and `GitHub` tabs. This is because the `GitHub Updater` tab is for general settings and since this plugin has the appropriate `GitHub Plugin URI` header the `GitHub` tab displays. 
