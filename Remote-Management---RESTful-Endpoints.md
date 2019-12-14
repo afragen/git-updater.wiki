@@ -12,8 +12,6 @@ Currently, GitHub Updater should work with iThemes Sync, InfiniteWP, ManageWP, M
 
 There will be overhead which may impact performance if using the filter to disable WP-Cron background updating and GitHub Updater, but only in the dashboard. It is best to not use this filter except when troubleshooting issues.
 
-[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-3.png|alt=remote management]]
-
 ### REST API Endpoints for Remote Management
 
 For a tutorial, see: [Continuous Integration for WordPress](https://medium.com/@limikael/continuous-integration-for-wordpress-d152ec4852e5). This does refer to a previous version.
