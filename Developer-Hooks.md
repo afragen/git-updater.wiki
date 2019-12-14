@@ -58,9 +58,11 @@ There is a hook to bypass the `wp_remote_get` calls for repo meta, readme.txt, a
 add_filter( 'github_updater_run_at_scale', '__return_true' );
 ~~~
 
-A filter hook `github_updater_add_admin_pages` to add additional pages to where GitHub Updater runs. This filter was deprecated in v9.1.0.
+A filter hook `github_updater_add_admin_pages` to add additional pages to where GitHub Updater runs.
 
 This filters the parameter `$admin_pages` whose default is the following and should return a merged array.
+
+ This filter was deprecated in v9.1.0.
 
 ~~~php
 $admin_pages = [
