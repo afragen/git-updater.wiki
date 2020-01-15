@@ -1,10 +1,10 @@
 ## Remote Management Services
 
-I have written the [Git Bulk Updater](https://github.com/afragen/git-bulk-updater) plugin to provide a simple, consistent method of remote site management. It will not tell you whether or not the plugin or theme has an update pending. What it will do is provide a simple method of remotely updating/reinstalling your plugins or themes using a similar method to branch switching. If you have any issues with any of the remote management services listed below, I encourage you to try this method.
+I have written the [Git Remote Updater](https://github.com/afragen/git-remote-updater) plugin to provide a simple, consistent method of remote site management. It will not tell you whether or not the plugin or theme has an update pending. What it will do is provide a simple method of remotely updating/reinstalling your plugins or themes using a similar method to branch switching. If you have any issues with any of the remote management services listed below, I encourage you to try this method.
 
 You must be using GitHub Updater v9.0.0+ on your sites for the Git Remote Updater.
 
-The **Git Bulk Updater** uses JSON files that are automatically created and downloaded to your computer when you click the **Make JSON file** button.
+The **Git Remote Updater** uses the Site URL and the REST API key associated with each individual site in it's Settings page.
 
 [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-14.png|alt=make JSON file]]
 
