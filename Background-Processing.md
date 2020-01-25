@@ -18,7 +18,13 @@ If you want to force background processing to initiate you can use either of the
 
 ## Revert To Foreground Processing
 
-If you want to force foreground processing, the original method, you can add the following filter hook to your functions.php file. You should **only** do this for debugging purposes. Some remote management features will not function.
+There are 2 methods to revert to foreground processing.
+
+You can select the setting to **Bypass WP-Cron Background Processing** on the Settings page
+
+[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-5.png|alt=bypass background processing checkbox]]
+
+or you can force foreground processing, the original method, by adding the following filter hook to your functions.php file. You should **only** do this for debugging purposes.
 
 ```php
 add_filter( 'github_updater_disable_wpcron', '__return_true' );
