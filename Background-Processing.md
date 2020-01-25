@@ -20,7 +20,7 @@ If you want to force background processing to initiate you can use either of the
 
 There are 2 methods to revert to foreground processing.
 
-You can select the setting to **Bypass WP-Cron Background Processing** on the Settings page
+You can select the setting to **Bypass WP-Cron Background Processing for Debugging** on the Settings page
 
 [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-5.png|alt=bypass background processing checkbox]]
 
