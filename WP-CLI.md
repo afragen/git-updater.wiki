@@ -5,8 +5,8 @@ GitHub Updater works with the WP-CLI commands for `wp plugin` and `wp theme` for
 GitHub Updater creates subcommands under the `wp plugin` and `wp theme` commands. The information on the subcommands can be found from the following commands.
 
 ```
-wp help plugin install-git
-wp help theme install-git
+wp plugin install-git --help
+wp theme install-git --help
 ```
 
 The syntax for the subcommands is as follows.
@@ -56,7 +56,7 @@ wp github-updater reset-api-key
 
 ### `wp github-updater cache <delete>`
 
-Using this command will delete the GitHub Updater cache. Transients will have to be reset at next load. Currently the only subcommand you can pass to `wp github-updater cache` is `wp github-updater cache delete`.
+Using this command will delete the GitHub Updater cache. Caches will have to be reset at next load. Currently the only subcommand you can pass to `wp github-updater cache` is `wp github-updater cache delete`.
 
 ### `wp github-updater reset-api-key`
 
