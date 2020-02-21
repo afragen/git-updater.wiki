@@ -2,7 +2,39 @@
 
 ### Composer
 
-Run the composer command: ```composer require afragen/github-updater```
+Configure your project's `composer.json` to add the following data in the proper places. If your `composer.json` file is missing some of these [properties](https://getcomposer.org/doc/04-schema.md), you can add them. This will add the `master` branch of GitHub Updater to the `wp-content/plugins` directory so that it can be used properly.
+
+```json
+{
+    "require": {
+        "afragen/github-updater": "dev-master"
+    },
+    "minimum-stability": "dev",
+    "repositories": [
+        {
+            "type": "package",
+            "package": {
+                "name": "afragen/github-updater",
+                "type": "wordpress-plugin",
+                "version": "0",
+                "require": {
+                    "composer/installers": "^1"
+                }
+            }
+        }
+    ],
+    "extra": {
+        "installer-paths": {
+            "wp-content/plugins/{$name}/": [
+                "type:wordpress-plugin"
+            ],
+            "wp-content/themes/{$name}/": [
+                "type:wordpress-theme"
+            ]
+        }
+    }
+}
+```
 
 ### `wp` command-line utility
 
