@@ -25,10 +25,10 @@ Configure your project's `composer.json` to add the following data in the proper
     ],
     "extra": {
         "installer-paths": {
-            "wp-content/plugins/{$name}/": [
+            "../../../wp-content/plugins/{$name}/": [
                 "type:wordpress-plugin"
             ],
-            "wp-content/themes/{$name}/": [
+            "../../../wp-content/themes/{$name}/": [
                 "type:wordpress-theme"
             ]
         }
