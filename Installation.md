@@ -2,7 +2,7 @@
 
 ### Composer
 
-Configure your project's `composer.json` to add the following data in the proper places. If your `composer.json` file is missing some of these [properties](https://getcomposer.org/doc/04-schema.md), you can add them. This will add the `master` branch of GitHub Updater to the `wp-content/plugins` directory so that it can be used properly.
+Configure your project's `composer.json` to add the following data in the proper places. If your `composer.json` file is missing some of these [properties](https://getcomposer.org/doc/04-schema.md), you can add them. This will add the `master` branch of GitHub Updater to the `wp-content/plugins` directory so that it can be used properly. If your `composer.json` file is at the root of your WordPress installation the below will work. If you are adding this to your plugin or theme you will need to adjust the `installer-paths` to `../../../wp-content/plugins/{$name}/` and/or `../../../wp-content/themes/{$name}/`
 
 ```json
 {
