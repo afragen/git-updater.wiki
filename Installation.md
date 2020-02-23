@@ -7,7 +7,7 @@ Configure your project's `composer.json` to add the following data in the proper
 ```json
 {
     "require": {
-        "afragen/github-updater": "dev-master"
+        "afragen/github-updater": "^9"
     },
     "minimum-stability": "dev",
     "repositories": [
