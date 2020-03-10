@@ -18,6 +18,6 @@ GitLab CE/Enterprise **requires** authentication with either a personal access t
 
 Use the full URI in your `Bitbucket Plugin URI` or `Bitbucket Theme URI` for a self-hosted installation. The settings should be similar to `Bitbucket Plugin URI: https://bitbucket.yourhost.com/<owner>/<repo>`. This will **not** be a copy/paste of the link to the repo.
 
-You will need your Bitbucket Server installation to have the [stash-archive](https://bitbucket.org/atlassian/stash-archive) plugin installed.
+You will need Bitbucket Server v5 or greater installed.
 
 Bitbucket Server repos are all private and a Bitbucket Server username/password is required.
