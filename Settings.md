@@ -34,9 +34,7 @@ Leave this empty if the plugin or theme is in a public repository. If your perso
 
 Add your personal Bitbucket username and [application password](https://confluence.atlassian.com/bitbucket/app-passwords-828781300.html) in the Bitbucket Settings tab or in the Install tab. In order to authenticate with the Bitbucket API you will need to have at least `read` privileges for the Bitbucket private repository.
 
-In order to specify a private repository you will need to check the box next to the repository name in the Settings tab.
-
-Leave this unchecked if the plugin or theme is in a public repository.
+After entering the Bitbucket Username and Password, GitHub Updater will automatically convert those values to a Bitbucket Pseudo-Token and save it. The Pseudo-Token is simply the `username:password` as a string. There is a colon `:` separating the 2 values.
 
 Do not include your username or password in the plugin or theme URI.
 
