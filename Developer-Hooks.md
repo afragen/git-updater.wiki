@@ -1,5 +1,7 @@
 ## Developer Hooks
 
+### Filter Hooks
+
 There are 2 added filter hooks specifically for developers wanting to distribute private themes/plugins to clients without the client having to interact with the Settings page.
 
 The first allows the developer to set any option(s) including access tokens for a specific plugin or theme. The anonymous function must return key/value pairs where the key is the option name or plugin/theme repo slug and the value is the token. You could set the GitHub Access Token in a similar fashion where the key is `github_access_token`. The filter hook `github_updater_token_distribution` has been deprecated. Please use the following hook.
@@ -109,6 +111,24 @@ add_filter( 'github_updater_remote_is_newer', function( $newer, $repo ) {
 ~~~
 
 The filter hook `github_updater_repo_cache_timeout` allows for a per repository override of the default cache timeout of 12 hours. It passes `$timeout` (a Unix timestamp), `$id` (the data identifier), `$response` (the data to be stored), and `$repo` (the repo name or null). The filter should return the `$timeout`.
+
+The filter hook `gitHub_updater_hide_branch_switcher` allows for a per repository override of displaying the branch switching row. It passes `$false`, the default return boolean, and `$slug`. `$slug` is either the plugin or theme slug. You must `return true` for the filter to skip the branch switcher. It is necessary to test for the specific plugin/theme you wish to effect. Simply returning `true` will effect all plugins/themes.
+
+~~~php
+add_filter(
+	'github_updater_hide_branch_switcher',
+	function( $false, $slug ) {
+		if ( 'plugin-noheader' === $slug ) {
+			return true;
+		}
+		if ('theme-noheader' === $slug ) {
+			return true;
+		}
+	}, 10, 2
+);
+~~~
+
+### Action Hooks
 
 The action hook `ghu_refresh_transients` is used to enter into the _Refresh Cache_ path. It would be used in the following manner.
 
