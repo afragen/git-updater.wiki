@@ -41,8 +41,10 @@ Configure your project's `composer.json` to add the following data in the proper
 [`WP-CLI`](http://wp-cli.org/) is the official command-line interface for WordPress. You can install `github-updater` with it like this:
 
 ```
-wp plugin install --activate https://github.com/afragen/github-updater/archive/master.zip
+wp plugin install --activate https://github.com/afragen/github-updater/archive/develop.zip
 ```
+
+**NB:**This only works for the `develop` branch. `master` may require a `composer update` in the future to properly run.
 
 ### Upload
 
@@ -57,15 +59,7 @@ wp plugin install --activate https://github.com/afragen/github-updater/archive/m
 2. Copy the `github-updater` folder to your `/wp-content/plugins/` directory.
 3. Go to the Plugins screen and click __Activate__.
 
-Check out the Codex for more information about [installing plugins manually](https://wordpress.org/support/article/managing-plugins/#manual-upload-via-wordpress-admin).
-
-### Git
-
-Using git, browse to your `/wp-content/plugins/` directory and clone this repository:
-
-`git clone https://github.com/afragen/github-updater.git`
-
-Then go to your Plugins screen and click __Activate__.
+Check out the Codex for more information about [installing plugins manually](https://wordpress.org/support/article/managing-plugins/#manual-upload-via-wordpress-admin)
 
 ### Install GitHub Updater as a Must Use Plugin (optional)
 
