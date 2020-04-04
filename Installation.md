@@ -44,7 +44,7 @@ Configure your project's `composer.json` to add the following data in the proper
 wp plugin install --activate https://github.com/afragen/github-updater/archive/develop.zip
 ```
 
-**NB:**This only works for the `develop` branch. `master` may require a `composer update` in the future to properly run.
+**NB:** This only works for the `develop` branch. `master` may require a `composer update` in the future to properly run.
 
 ### Upload
 
