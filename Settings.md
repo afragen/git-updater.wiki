@@ -24,7 +24,7 @@ Private repositories that require some sort of additional authentication or ackn
 
 [[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-1.png|alt=GitHub Settings tab]]
 
-In order to specify a private repository you will need to obtain a [personal access token](https://github.com/settings/tokens/new). Once you have this, simply add the token in the GitHub Settings tab. If a plugin or theme will not work with your personal access token; add the appropriate access token in the Install tab.
+In order to specify a private repository you will need to obtain a [personal access token](https://github.com/settings/tokens/new). The access token must have `read` privileges for **repos** and **repo:packages**. Once you have this, simply add the token in the GitHub Settings tab. If a plugin or theme will not work with your personal access token; add the appropriate access token in the Install tab.
 
 Leave this empty if the plugin or theme is in a public repository. If your personal access token allows `read` access to a private repository, that repository will not display as needing an access token.
 
