@@ -32,7 +32,7 @@ array(
 	'gitea_access_token'        => 'my_gitea_access_token',
 
 	'my-repo-slug'              => 'my-repo-slug_access_token', //for private GitHub or any GitLab repositories
-	'my-other-repo-slug'        => '1', //for private Bitbucket repositories 
+	'my-other-repo-slug'        => 'my-repo-slug_psuedo_token', //for private Bitbucket repositories 
 );
 ~~~
 
