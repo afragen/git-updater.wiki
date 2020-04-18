@@ -41,10 +41,8 @@ Configure your project's `composer.json` to add the following data in the proper
 [`WP-CLI`](http://wp-cli.org/) is the official command-line interface for WordPress. You can install `github-updater` with it like this:
 
 ```
-wp plugin install --activate https://github.com/afragen/github-updater/archive/develop.zip
+wp plugin install --activate https://github.com/afragen/github-updater/archive/master.zip
 ```
-
-**NB:** This may only work for the `develop` branch. `master` may require a `composer update` in the future to properly run.
 
 ### Upload
 
