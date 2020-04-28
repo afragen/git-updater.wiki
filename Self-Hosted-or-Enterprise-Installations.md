@@ -16,18 +16,17 @@ GitLab CE/Enterprise **requires** authentication with either a personal access t
 
 ### Bitbucket Server Support
 
-Your URI will depend upon whether your a group or an individual on Bitbucket Server. The URI for the header will be in the following format.
+Your URI will depend upon whether you're a group or an individual on Bitbucket Server. The URI for the header will be in the following format. If you are a group the standard documentation regarding the header format applies.
 
-```
-Group URI: https://bitbucket.example.com/projects/<owner>/<repo>
-User URI: https://bitbucket.example.com/users/<owner>/<repo>
-```
+If you're an individual and it's a _user_ repository you will need to prepend a `~` to `<owner>` as `~<owner>`.
 
 If you are a group, you should use the following example format
-`Bitbucket Plugin URI: https://bitbucket.example.com/projects/<owner>/<repo>`
+
+    Bitbucket Plugin URI: https://bitbucket.example.com/<owner>/<repo>
 
 If you are an individual, you should use the following example format
-`Bitbucket Plugin URI: https://bitbucket.example.com/users/<owner>/<repo>`
+
+    Bitbucket Plugin URI: https://bitbucket.example.com/~<owner>/<repo>
 
 This will **not** be a copy/paste of the link to the repo.
 
