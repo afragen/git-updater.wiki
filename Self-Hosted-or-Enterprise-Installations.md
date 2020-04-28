@@ -16,7 +16,20 @@ GitLab CE/Enterprise **requires** authentication with either a personal access t
 
 ### Bitbucket Server Support
 
-Use the full URI in your `Bitbucket Plugin URI` or `Bitbucket Theme URI` for a self-hosted installation. The settings should be similar to `Bitbucket Plugin URI: https://bitbucket.yourhost.com/<owner>/<repo>`. This will **not** be a copy/paste of the link to the repo.
+Your URI will depend upon whether your a group or an individual on Bitbucket Server. The URI for the header will be in the following format.
+
+```
+Group URI: https://bitbucket.example.com/projects/<owner>/<repo>
+User URI: https://bitbucket.example.com/users/<owner>/<repo>
+```
+
+If you are a group, you should use the following example format
+`Bitbucket Plugin URI: https://bitbucket.example.com/projects/<owner>/<repo>`
+
+If you are an individual, you should use the following example format
+`Bitbucket Plugin URI: https://bitbucket.example.com/users/<owner>/<repo>`
+
+This will **not** be a copy/paste of the link to the repo.
 
 You will need Bitbucket Server v5 or greater installed.
 
