@@ -18,7 +18,7 @@ GitLab CE/Enterprise **requires** authentication with either a personal access t
 
 Your URI will depend upon whether you're a group or an individual on Bitbucket Server. The URI for the header will be in the following format. If you are a group the standard documentation regarding the header format applies.
 
-If you're an individual and it's a _user_ repository you will need to prepend a `~` to `<owner>` as `~<owner>`.
+If you're an individual and it's a _user_ repository you will need to prefixed with a `~` to `<owner>` as `~<owner>`.
 
 If you are a group, you should use the following example format
 
