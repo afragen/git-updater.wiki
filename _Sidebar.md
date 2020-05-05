@@ -13,5 +13,6 @@
 * [[Messages|Messages]]
 * [[WordPress.org Directory|WordPress.org-Directory]]
 * [[Developer Hooks|Developer-Hooks]]
+* [[User Build Processes|User-Build-Processes]]
 * [[Translations|Translations]]
 * [[Extras and Credits|Extras-and-Credits]]
