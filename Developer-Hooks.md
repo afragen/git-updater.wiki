@@ -93,7 +93,7 @@ The filter hook `github_updater_override_dot_org` provides a method of returning
 
 ~~~php
 add_filter( 'github_updater_override_dot_org', function( $overrides ) {
-    return array_merge( [ 
+    return array_merge( $overrides, [ 
         'the-events-calendar-category-colors/the-events-calendar-category-colors.php', //plugin format
         'my-popular-theme' // theme slug
     ] );
