@@ -92,11 +92,11 @@ The filter hook `github_updater_save_redirect` provides for a way to redirect ba
 The filter hook `github_updater_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
 
 ~~~php
-add_filter( 'github_updater_override_dot_org', function() {
-    return [ 
+add_filter( 'github_updater_override_dot_org', function( $overrides ) {
+    return array_merge( [ 
         'the-events-calendar-category-colors/the-events-calendar-category-colors.php', //plugin format
         'my-popular-theme' // theme slug
-    ];
+    ] );
 });
 ~~~
 
