@@ -7,9 +7,12 @@ GitHub Updater creates subcommands under the `wp plugin` and `wp theme` commands
 ```
 wp plugin install-git --help
 wp theme install-git --help
+
+wp plugin branch-switch --help
+wp theme branch-switch --help
 ```
 
-The syntax for the subcommands is as follows.
+The syntax for the subcommands to install repositories via GitHub Updater is as follows.
 
 ```
 wp plugin install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--github] [--bitbucket] [--gitlab]
@@ -19,7 +22,7 @@ wp theme install-git <uri> [--branch=<branch_name] [--token=<access_token>] [--g
 When using the `install-git ` subcommand the following optional parameters are needed to install different branches, private repositories, or from self-hosted git installations.
 
 ### Installing Branches
-To install a specific brach, set the option `--branch=develop` or whatever the branch name is. The default is `master`.
+To install a specific branch, set the option `--branch=develop` or whatever the branch name is. The default is `master`.
 
 ### Installing Private GitHub or GitLab Repositories
 For private GitHub or GitLab repositories you can set an access token by using `--token=my_super_secret_token`.
@@ -27,7 +30,7 @@ For private GitHub or GitLab repositories you can set an access token by using `
 ### Installing Private Bitbucket Repositories
 For private Bitbucket repositories set `--token=username:password`. These are your Bitbucket username and app password with `read` access. Don't forget to separate the values with a colon.
 
-## Installing from Self-Hosted Git Installations
+### Installing from Self-Hosted Git Installations
 For self-hosted git installations such as self-hosted GitHub or self-hosted GitLab, you must set the appropriate parameter. These parameters are optional for repositories on GitHub.com, Bitbucket.org, GitLab.com or Gitea.
 
 ```
@@ -35,6 +38,16 @@ For self-hosted git installations such as self-hosted GitHub or self-hosted GitL
 --bitbucket
 --gitlab
 --gitea
+```
+
+## Branch Switching
+To switch an installed repository to a different branch use the following commands. The `<slug>` for a plugin or a theme is similar. It will appear as the repository folder name. Both parameters are required.
+
+The syntax for the subcommands to switch branches of repositories via GitHub Updater is as follows.
+
+```
+wp plugin branch-switch <slug> <branch>
+wp theme branch-switch <slug> <branch>
 ```
 
 ## GitHub Updater Commands
