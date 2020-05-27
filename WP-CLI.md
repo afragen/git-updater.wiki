@@ -38,6 +38,7 @@ For self-hosted git installations such as self-hosted GitHub or self-hosted GitL
 --bitbucket
 --gitlab
 --gitea
+--gist
 ```
 
 ## Branch Switching
