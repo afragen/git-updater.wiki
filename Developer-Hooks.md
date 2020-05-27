@@ -87,6 +87,8 @@ The filter hook `github_updater_add_settings_subtabs` filters the main `GitHub U
 
 The filter hook `github_updater_add_repo_setting_field` provides a hook to add in specific settings for each supported API. It should return an array.
 
+The filter hook `github_updater_number_rollbacks` provides a hook to add the minimum number of tags for rollback in branch switching. Default is 1. This value is not modifiable when using release assets. It should return an integer.
+
 The filter hook `github_updater_save_redirect` provides for a way to redirect back to the calling subtab during a _save_ event. It should return a merged array.
 
 The filter hook `github_updater_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
