@@ -86,3 +86,9 @@ Instead of the `GitHub Theme URI` header you will need to use the `Gitea Theme U
 You must set a Gitea access token. 
 
 * Go to your Gitea Settings page under the Account tab. From here you can retrieve or reset your GitLab access token.
+
+### Gist Support
+
+Instead of the `GitHub Plugin URI` header you will need to use the `Gist Plugin URI` header.
+
+Instead of the `GitHub Theme URI` header you will need to use the `Gist Theme URI` header.
