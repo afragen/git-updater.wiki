@@ -1,7 +1,7 @@
 Many users have different build processes that may be helpful to others.
 
-# BitBucket (For themes)
-These steps may be applicable to more services but have only been tested within bitbucket. This setup will create a new release asset when the style.css file within the theme has its' version updated, and that version doesn't already exist as a release. It will automatically create the tag alongside all other steps.
+# Bitbucket (For themes)
+These steps may be applicable to more services but have only been tested within Bitbucket. This setup will create a new release asset when the style.css file within the theme has its' version updated, and that version doesn't already exist as a release. It will automatically create the tag alongside all other steps.
 
 ## Pipeline 
 
