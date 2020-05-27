@@ -10,14 +10,14 @@ Required environment variables to be set on your repo and preferably hidden:
 - `$APP_USERNAME`: The bitbucket account that has admin access to this repo
 - `$APP_PASSWORD`: The password for the bitbucket account
 
-Vars provided by BitBucket:
+Vars provided by Bitbucket:
 - `$BITBUCKET_REPO_SLUG`
 - `$BITBUCKET_TAG`
 
 ### A specimen pipeline can be found below as a point of reference
 
 <details>
-  <summary>Specimen BitBucket Pipeline</summary>
+  <summary>Specimen Bitbucket Pipeline</summary>
     
     # This is a sample build configuration for PHP.
     # Check our guides at https://confluence.atlassian.com/x/e8YWN for more examples.
