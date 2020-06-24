@@ -2,7 +2,7 @@
 
 A separate git hosted repository may be used for updating Language Packs. This repository must be a **public** repository. What's the point of putting translation files in a private repository.
 
-Simply add the header `GitHub Languages`, `Bitbucket Languages`, or `GitLab Languages` to the headers of the plugin or theme. The URI for this header are in the same format as for the plugins or themes. You must use the full URI for this header.
+Simply add the header `GitHub Languages`, `Bitbucket Languages`, or `GitLab Languages` to the headers of the plugin or theme. The URI for this header are in the same format as for the plugins or themes. You must use the **full URI** for this header.
 
 Example, `GitHub Languages: https://github.com/afragen/github-updater-translations`
 
