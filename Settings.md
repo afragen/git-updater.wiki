@@ -63,3 +63,12 @@ There is support for [GitLab Build Artifacts](https://gitlab.com/help/user/proje
 Branch switching will not be available for repositories using release assets to update.
 
 **You must tag your releases to use this feature.**
+
+### Primary Branch
+
+An **optional header** is available for use if your plugin or theme has a primary branch other than `master`. Historically a new repository created in GitHub was created with a `master` branch. Indications are that this will change to a `main` branch. The default is still `master` and for historical reasons this has been more consistent among GitHub, Bitbucket, GitLab, etc.
+
+If you as a developer wish to use another branch as your _production-ready_ branch, as in git-flow, you can now set this via the `Primary Branch` header.
+
+Example, `Primary Branch: main` if you have changed your repository to use `main` instead of `master`.
+
