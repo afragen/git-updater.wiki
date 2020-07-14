@@ -6,7 +6,7 @@ By default, GitHub Updater will pull from the `HEAD` of the `master` branch. It 
 
 ## Tagging
 
-This applies to the `master` branch only.
+This applies to the primary branch only. By default this is `master` but can be changed using the `Primary Branch` header.
 
 GitHub Updater recognizes tagged releases. If tags are present, GitHub Updater uses the most current tagged release as the download link for updates.
 
