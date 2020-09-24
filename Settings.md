@@ -54,9 +54,7 @@ An **optional header** is available for use if your plugin or theme requires upd
 
 Use `Release Asset:`. eg., `Release Asset: true`.
 
-You may only have a single release asset associated with the release. GitHub Updater is coded to pick up the **first** release asset for the release. If there are more than one release assets associated with the release this may lead to incorrect results. While there is no restriction on what the release asset may be named, if there are more than one release assets, then naming restrictions will be required in a future release.
-
-Your release asset filename might be generated automatically. If you have more than one release asset the asset name used for updating **must** be in the following format, `$repo-$tag.zip`.
+Your release asset filename might be generated automatically. While there is no restriction on what the release asset may be named, if there are more than one release assets per release, then naming restrictions will be required in the following format. The asset name used for updating **must** be in the following format, `$repo-$tag.zip`.
 
 Example, `$repo-$tag.zip` where `$repo` is the repository slug and `$tag` is the newest release tag, example `test-plugin-0.7.3.zip`.
 
