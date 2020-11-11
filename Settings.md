@@ -64,6 +64,8 @@ Branch switching will not be available for repositories using release assets to 
 
 **You must tag your releases to use this feature.**
 
+NB: If your current version number and version number inside a release asset do not match you can end up in an endless cycle of _seeing_ an update and then updating to an older release asset. GitHub Updater checks the repository for the version number but will serve the latest release asset as the download package.
+
 ### Primary Branch
 
 An **optional header** is available for use if your plugin or theme has a primary branch other than `master`. Historically a new repository created in GitHub was created with a `master` branch. Indications are that this will change to a `main` branch. The default is still `master` and for historical reasons this has been more consistent among GitHub, Bitbucket, GitLab, etc.
