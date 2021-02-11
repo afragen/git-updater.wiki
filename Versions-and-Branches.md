@@ -6,6 +6,8 @@ GitHub Updater reads the `Version` headers from both the local file and the remo
 
 By default, GitHub Updater will pull from the `HEAD` of the `master` branch. It will use these file versions for comparison purposes. However, you can also tell GitHub Updater to use tags or alternate branches instead of the default for updating. `master` but can be changed using the `Primary Branch` header.
 
+As an example, `Primary Branch: main` if you've created a new, recent GitHub repository and the new default branch ins `main`.
+
 ## Tagging
 
 This applies to the primary branch only. By default this is `master` but can be changed using the `Primary Branch` header.
