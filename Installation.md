@@ -7,20 +7,14 @@ Configure your project's `composer.json` to add the following data in the proper
 ```json
 {
     "require": {
-        "afragen/github-updater": "^9"
+        "afragen/github-updater": "^9",
+        "composer/installers": "^1"
     },
     "minimum-stability": "dev",
     "repositories": [
         {
-            "type": "package",
-            "package": {
-                "name": "afragen/github-updater",
-                "type": "wordpress-plugin",
-                "version": "0",
-                "require": {
-                    "composer/installers": "^1"
-                }
-            }
+            "type": "vcs",
+            "url": "https://github.com/afragen/github-updater"
         }
     ],
     "extra": {
