@@ -2,7 +2,7 @@
 
 ### Naming Conventions
 
-Folder/Directory slugs and plugin/theme slugs **must** be identical. Otherwise, updating, branch switching, etc. may not function correctly. GitHub Updater will make every effort to correct improper naming that may result from uploading zip files for installation, though this will only happen during an update, a branch switch, or an install.
+Folder/Directory slugs and plugin/theme slugs **must** be identical. Otherwise, updating, branch switching, etc. may not function correctly. Git Updater will make every effort to correct improper naming that may result from uploading zip files for installation, though this will only happen during an update, a branch switch, or an install.
 
 By convention, the main plugin file or theme `style.css` file may not be in a subfolder. It must be in the root of the directory.
 
@@ -10,7 +10,7 @@ No two slugs may be identical. This also means a plugin slug and a theme slug ca
 
 #### Example for naming conventions
 
-As an example, if the repository for plugin you want to install and update with the GitHub Updater is located at `https://github.com/user/good-plugin`, its directory and file structure should look something like this:
+As an example, if the repository for plugin you want to install and update with the Git Updater is located at `https://github.com/user/good-plugin`, its directory and file structure should look something like this:
 
     ├── good-plugin.php
     ├── readme.txt
@@ -29,17 +29,16 @@ There must be a `GitHub Plugin URI`, `Bitbucket Plugin URI`, `GitLab Plugin URI`
 
 ~~~php
 /**
- * Plugin Name:       GitHub Updater
- * Plugin URI:        https://github.com/afragen/github-updater
+ * Plugin Name:       Git Updater
+ * Plugin URI:        https://github.com/afragen/git-updater
  * Description:       A plugin to automatically update GitHub, Bitbucket or GitLab hosted plugins and themes. It also allows for remote installation of plugins or themes into WordPress.
- * Version:           1.0.0
+ * Version:           10.0.0
  * Author:            Andy Fragen
- * License:           GNU General Public License v2
- * License URI:       http://www.gnu.org/licenses/gpl-2.0.html
- * Domain Path:       /languages
- * Text Domain:       github-updater
- * GitHub Plugin URI: https://github.com/afragen/github-updater
- * GitHub Languages:  https://github.com/afragen/github-updater-translations
+ * License:           MIT
+  * Domain Path:       /languages
+ * Text Domain:       git-updater
+ * GitHub Plugin URI: https://github.com/afragen/git-updater
+ * GitHub Languages:  https://github.com/afragen/git-updater-translations
  */
 ~~~
 
