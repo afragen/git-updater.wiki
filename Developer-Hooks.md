@@ -2,12 +2,14 @@
 
 ### Filter Hooks
 
+All filter hooks are renamed for Git Updater v10. There will be deprecations. A new setting in Git Updater Settings tab will log these errors to the debug.log.
+
 There are 2 added filter hooks specifically for developers wanting to distribute private themes/plugins to clients without the client having to interact with the Settings page.
 
 The first allows the developer to set any option(s) including access tokens for a specific plugin or theme. The anonymous function must return key/value pairs where the key is the option name or plugin/theme repo slug and the value is the token. You could set the GitHub Access Token in a similar fashion where the key is `github_access_token`. The filter hook `github_updater_token_distribution` has been deprecated. Please use the following hook.
 
 ~~~php
-add_filter( 'github_updater_set_options',
+add_filter( 'gu_set_options',
 	function () {
 		return array( 
 			'my-private-theme'    => 'kjasdp984298asdvhaljsg984aljhgosrpfiu',
@@ -16,7 +18,7 @@ add_filter( 'github_updater_set_options',
 	} );
 ~~~
 
-The following keys are available for the `'github_updater_set_options'` hook.
+The following keys are available for the `'gu_set_options'` hook.
 
 ~~~php
 array(
@@ -36,31 +38,31 @@ array(
 );
 ~~~
 
-The filter hook `github_updater_hide_settings` will simply make the Settings page unavailable.
+The filter hook `gu_hide_settings` will simply make the Settings page unavailable.
 
 ~~~php
-add_filter( 'github_updater_hide_settings', '__return_true' );
+add_filter( 'gu_hide_settings', '__return_true' );
 ~~~
 
 There is a hook to bypass the WP-Cron API calls and return to the traditional method of sequentially polling APIs during the page load. It is also useful to help debug API calls or if your WP-Cron is having problems. Add the following hook to enable.
 
 ~~~php
-add_filter( 'github_updater_disable_wpcron', '__return_true' );
+add_filter( 'gu_disable_wpcron', '__return_true' );
 ~~~
 
 A filter hook into `API::exit_no_update()` so that the user can always check for a new update via the following hook.
 
 ~~~php
-add_filter( 'ghu_always_fetch_update', '__return_true' );
+add_filter( 'gu_always_fetch_update', '__return_true' );
 ~~~
 
-There is a hook to bypass the `wp_remote_get` calls for repo meta, readme.txt, and changelogs. These data provide for a richer experience in _View details_. If you are running GitHub Updater at scale you will certain get more performance by omitting these API calls. Add the following hook to enable. This is likely less relevant with the transition to using WP-Cron for API calls.
+There is a hook to bypass the `wp_remote_get` calls for repo meta, readme.txt, and changelogs. These data provide for a richer experience in _View details_. If you are running Git Updater at scale you will certain get more performance by omitting these API calls. Add the following hook to enable. This is likely less relevant with the transition to using WP-Cron for API calls.
 
 ~~~php
-add_filter( 'github_updater_run_at_scale', '__return_true' );
+add_filter( 'gu_run_at_scale', '__return_true' );
 ~~~
 
-A filter hook `github_updater_add_admin_pages` to add additional pages to where GitHub Updater runs.
+A filter hook `github_updater_add_admin_pages` to add additional pages to where Git Updater runs.
 
 This filters the parameter `$admin_pages` whose default is the following and should return a merged array.
 
@@ -81,20 +83,20 @@ $admin_pages = [
 		];
 ~~~
 
-The filter hook `github_updater_add_settings_tabs` filters the main parameter `$tabs` and allows the addition of other tabs to the GitHub Updater Settings page. This is how the _Install Plugin_, _Install Theme_, and _Remote Management_ tabs are added. It should return a merged array.
+The filter hook `gu_add_settings_tabs` filters the main parameter `$tabs` and allows the addition of other tabs to the Git Updater Settings page. This is how the _Install Plugin_, _Install Theme_, and _Remote Management_ tabs are added. It should return a merged array.
 
-The filter hook `github_updater_add_settings_subtabs` filters the main `GitHub Updater` subtab to allow for API subtabs. It should return a merged array.
+The filter hook `gu_add_settings_subtabs` filters the main `Git Updater` subtab to allow for API subtabs. It should return a merged array.
 
-The filter hook `github_updater_add_repo_setting_field` provides a hook to add in specific settings for each supported API. It should return an array.
+The filter hook `gu_add_repo_setting_field` provides a hook to add in specific settings for each supported API. It should return an array.
 
-The filter hook `github_updater_number_rollbacks` provides a hook to add the minimum number of tags for rollback in branch switching. Default is 1. This value is not modifiable when using release assets. It should return an integer.
+The filter hook `gu_number_rollbacks` provides a hook to add the minimum number of tags for rollback in branch switching. Default is 1. This value is not modifiable when using release assets. It should return an integer.
 
-The filter hook `github_updater_save_redirect` provides for a way to redirect back to the calling subtab during a _save_ event. It should return a merged array.
+The filter hook `gu_save_redirect` provides for a way to redirect back to the calling subtab during a _save_ event. It should return a merged array.
 
-The filter hook `github_updater_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
+The filter hook `gu_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
 
 ~~~php
-add_filter( 'github_updater_override_dot_org', function( $overrides ) {
+add_filter( 'gu_override_dot_org', function( $overrides ) {
     return array_merge( $overrides, [ 
         'the-events-calendar-category-colors/the-events-calendar-category-colors.php', //plugin format
         'my-popular-theme' // theme slug
@@ -102,33 +104,33 @@ add_filter( 'github_updater_override_dot_org', function( $overrides ) {
 });
 ~~~
 
-The filter hook `github_updater_post_construct_download_link` allows the developer to specify a ZipFile URL to be used as a rollback package. It passes the `$repo` and rollback tag, which is a branch name or tag, and returns a download link.
+The filter hook `gu_post_construct_download_link` allows the developer to specify a ZipFile URL to be used as a rollback package. It passes the `$repo` and rollback tag, which is a branch name or tag, and returns a download link.
 
-The filter hook `github_updater_remote_is_newer` allows the developer to utilize their own version comparison. It passes the `$newer` variable, a boolean, and the `$repo` which is an object containing the repository data. You must return a boolean.
+The filter hook `gu_remote_is_newer` allows the developer to utilize their own version comparison. It passes the `$newer` variable, a boolean, and the `$repo` which is an object containing the repository data. You must return a boolean.
 
 ~~~php
-add_filter( 'github_updater_remote_is_newer', function( $newer, $repo ) {
+add_filter( 'gu_remote_is_newer', function( $newer, $repo ) {
     return $newer;
 }, 10, 2 );
 ~~~
 
-The filter hook `github_updater_repo_cache_timeout` allows for a per repository override of the default cache timeout of 12 hours. It passes `$timeout` (a Unix timestamp), `$id` (the data identifier), `$response` (the data to be stored), and `$repo` (the repo name or null). The filter should return the `$timeout`.
+The filter hook `gu_repo_cache_timeout` allows for a per repository override of the default cache timeout of 12 hours. It passes `$timeout` (a Unix timestamp), `$id` (the data identifier), `$response` (the data to be stored), and `$repo` (the repo name or null). The filter should return the `$timeout`.
 ### Action Hooks
 
-The action hook `ghu_refresh_transients` is used to enter into the _Refresh Cache_ path. It would be used in the following manner.
+The action hook `gu_refresh_transients` is used to enter into the _Refresh Cache_ path. It would be used in the following manner.
 
 ~~~php
-add_action( 'ghu_refresh_transients', 'my_function_when_transients_are_deleted' );
+add_action( 'gu_refresh_transients', 'my_function_when_transients_are_deleted' );
 ~~~
 
-The action hook `github_updater_install_settings_fields` provides for a hook to add fields for the `Install Plugins` and `Install Themes` API specific dropdown menu.
+The action hook `gu_install_settings_fields` provides for a hook to add fields for the `Install Plugins` and `Install Themes` API specific dropdown menu.
 
-The action hook `github_updater_pre_rest_process_request` allows for an action to occur within `Rest_Update::process_request()`.
+The action hook `gu_pre_rest_process_request` allows for an action to occur within `Rest_Update::process_request()`.
 
-The action hook `github_updater_post_rest_process_request` allows for an action to occur just before the termination of `Rest_Update::process_request()`. 
+The action hook `gu_post_rest_process_request` allows for an action to occur just before the termination of `Rest_Update::process_request()`. 
 
-The action hook `github_updater_add_admin_page` adds data to a designated Settings page.
+The action hook `gu_add_admin_page` adds data to a designated Settings page.
 
-The action hook `github_updater_add_settings` adds data to API specific settings pages.
+The action hook `gu_add_settings` adds data to API specific settings pages.
 
-The action hook `github_updater_update_settings` adds ability to save options in add-in classes.
+The action hook `gu_update_settings` adds ability to save options in add-in classes.
