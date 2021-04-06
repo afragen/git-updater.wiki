@@ -1,16 +1,16 @@
 ## Settings
 
-[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-5.png|alt=GitHub Updater Settings tab]]
+[[https://github.com/afragen/git-updater/blob/develop/wiki-assets/screenshot-5.png|alt=GitHub Updater Settings tab]]
 
 ### Refreshing Cache
 
-Use the **Refresh Cache** button in the `GitHub Updater Settings Page` screen and all the cached data will be deleted and the API will be queried again. This may cause timeout issues against the API, especially the GitHub API which only allows 60 unauthenticated calls per hour. Please set a Personal GitHub Access Token to avoid these timeouts.
+Use the **Refresh Cache** button in the `Git Updater Settings Page` screen and all the cached data will be deleted and the API will be queried again. This may cause timeout issues against the API, especially the GitHub API which only allows 60 unauthenticated calls per hour. Please set a Personal GitHub Access Token to avoid these timeouts.
 
 Under normal circumstances, the cache expires and is refreshed every 12 hours.
 
 ### Settings Tabs for Git Hosts
 
-Settings tabs for all git hosts are created dynamically. By default you will have the general `GitHub Updater` and `GitHub` tabs. This is because the `GitHub Updater` tab is for general settings and since this plugin has the appropriate `GitHub Plugin URI` header the `GitHub` tab displays. 
+Settings tabs for all git hosts are created dynamically. By default you will have the general `Git Updater` and `GitHub` tabs. This is because the `Git Updater` tab is for general settings and since this plugin has the appropriate `GitHub Plugin URI` header the `GitHub` tab displays. 
 
 If you have appropriately configured plugins or themes for Bitbucket, GitLab, or Gitea then those tabs will also display. You will be able to add/change your credentials here.
 
@@ -22,7 +22,7 @@ Private repositories that require some sort of additional authentication or ackn
 
 #### GitHub Private Repositories
 
-[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-1.png|alt=GitHub Settings tab]]
+[[https://github.com/afragen/git-updater/blob/develop/wiki-assets/screenshot-1.png|alt=GitHub Settings tab]]
 
 In order to specify a private repository you will need to obtain a [personal access token](https://github.com/settings/tokens/new). The access token must have `read` privileges for **repo** and **read:packages**. Once you have this, simply add the token in the GitHub Settings tab. If a plugin or theme will not work with your personal access token; add the appropriate access token in the Install tab.
 
@@ -30,11 +30,11 @@ Leave this empty if the plugin or theme is in a public repository. If your perso
 
 #### Bitbucket Private Repositories
 
-[[https://github.com/afragen/github-updater/blob/develop/wiki-assets/screenshot-4.png|alt=Bitbucket Settings tab]]
+[[https://github.com/afragen/git-updater/blob/develop/wiki-assets/screenshot-4.png|alt=Bitbucket Settings tab]]
 
 Add your personal Bitbucket username and [application password](https://confluence.atlassian.com/bitbucket/app-passwords-828781300.html) in the Bitbucket Settings tab or in the Install tab. In order to authenticate with the Bitbucket API you will need to have at least `read` privileges for the Bitbucket private repository.
 
-After entering the Bitbucket Username and Password, GitHub Updater will automatically convert those values to a Bitbucket Pseudo-Token and save it. The Pseudo-Token is simply the `username:password` as a string. There is a colon `:` separating the 2 values.
+After entering the Bitbucket Username and Password, Git Updater will automatically convert those values to a Bitbucket Pseudo-Token and save it. The Pseudo-Token is simply the `username:password` as a string. There is a colon `:` separating the 2 values.
 
 Do not include your username or password in the plugin or theme URI.
 
@@ -46,7 +46,7 @@ Use `Requires at least:` to set the minimum required version of WordPress needed
 
 Use `Requires PHP:` to set the minimum required version of PHP needed for your plugin or theme. eg. `Requires PHP: 5.6`
 
-At the moment the default values are **WordPress 4.6** and **PHP 5.6**
+At the moment the default values are **WordPress 5.2** and **PHP 7.0**
 
 ### Release Assets
 
