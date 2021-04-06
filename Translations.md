@@ -1,6 +1,6 @@
 ## Translations
 
-Please submit translation PRs to [GitHub Updater Translations](https://github.com/afragen/github-updater-translations). This will allow me to keep language pack updates decoupled and independent of the main plugin and much more timely. You need only submit PRs for the `.po` files to the `languages` directory.
+Please submit translation PRs to [Git Updater Translations](https://github.com/afragen/git-updater-translations). This will allow me to keep language pack updates decoupled and independent of the main plugin and much more timely. You need only submit PRs for the `.po` files to the `languages` directory.
 
 ### Original translations by
 
