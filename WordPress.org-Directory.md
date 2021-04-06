@@ -1,4 +1,4 @@
-This plugin is [not allowed in the wp.org repo](https://github.com/afragen/github-updater/issues/34). :frowning:
+This plugin is [not allowed in the wp.org repo](https://github.com/afragen/git-updater/issues/34). :frowning:
 
 ## Hosting Plugin in WP.org Directory
 
@@ -10,14 +10,14 @@ The same applies for Bitbucket, GitLab or other git server hosted plugins.
 
 ## Overriding WP.org Directory Updates
 
-Rarely there is a plugin or theme on the WP.org directory that has an _identical_ slug to a plugin or theme you are developing. Under normal circumstances if the version number of the plugin on WP.org is higher; GitHub Updater will update from the higher version number. This will cause your plugin or theme to be overwritten by the plugin or theme on WP.org.
+Rarely there is a plugin or theme on the WP.org directory that has an _identical_ slug to a plugin or theme you are developing. Under normal circumstances if the version number of the plugin on WP.org is higher; Git Updater will update from the higher version number. This will cause your plugin or theme to be overwritten by the plugin or theme on WP.org.
 
 There's a filter hook to set which plugins or themes should override WP.org for updating. This filter hook mitigates that potential conflict.
 
-The filter hook `github_updater_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
+The filter hook `gu_override_dot_org` provides a method of returning an array of plugin/theme data to override dot org. It should return an array.
 
 ~~~php
-add_filter( 'github_updater_override_dot_org', function() {
+add_filter( 'gu_override_dot_org', function() {
     return [ 
         'the-events-calendar-category-colors/the-events-calendar-category-colors.php', //plugin format
         'my-popular-theme' // theme slug
