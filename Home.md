@@ -1,16 +1,17 @@
 [[https://github.com/afragen/github-updater/blob/master/assets/GitHub_Updater_logo_small.png|alt=Github Updater logo]]
-# GitHub Updater
+# Git Updater
+
+## Version 10 is a rebrand and very big update. Things will break.
 
 [![Build Status](https://travis-ci.org/afragen/github-updater.svg?branch=develop)](https://travis-ci.org/afragen/github-updater)
 
-* Contributors: [Andy Fragen](https://github.com/afragen), [Gary Jones](https://github.com/GaryJones), [Seth Carstens](https://github.com/scarstens), [Mikael Lindqvist](https://github.com/limikael), [contributors](https://github.com/afragen/github-updater/graphs/contributors)
+* Contributors: [Andy Fragen](https://github.com/afragen), [contributors](https://github.com/afragen/github-updater/graphs/contributors)
 * Tags: plugin, theme, update, updater, github, bitbucket, gitlab, gitea, remote install
-* Requires at least: 4.6
-* Requires PHP: 5.6
+* Requires at least: 5.2
+* Requires PHP: 7.0
 * Stable tag: [master](https://github.com/afragen/github-updater/releases/latest)
-* Donate link: https://thefragens.com/github-updater-donate
-* License: GPLv2 or later
-* License URI: https://www.gnu.org/licenses/gpl-2.0.html
+* Donate link: https://thefragens.com/git-updater-donate
+* License: MIT
 
 
 A simple plugin to enable automatic updates to your GitHub, Bitbucket, GitLab, or Gitea hosted WordPress plugins, themes, and language packs. It also allows for the remote installation of plugins or themes.
@@ -19,8 +20,8 @@ A simple plugin to enable automatic updates to your GitHub, Bitbucket, GitLab, o
 
 This plugin was designed to simply update any GitHub hosted WordPress plugin or theme. Your plugin or theme **must** contain a header in the style.css header or in the plugin's header denoting the location on GitHub. The format is as follows.
 
-`GitHub Plugin URI: afragen/github-updater`  
-`GitHub Plugin URI: https://github.com/afragen/github-updater`
+`GitHub Plugin URI: afragen/git-updater`  
+`GitHub Plugin URI: https://github.com/afragen/git-updater`
 
 or
 
@@ -32,4 +33,4 @@ or
 
 ## Slack
 
-We now have a [Slack team for GitHub Updater](https://github-updater.slack.com). Please [click here for an invite](https://github-updater.herokuapp.com). You will be automatically added to the _#general_ and _#support_ channels. Please take a look at other channels too.
+We now have a [Slack team for Git Updater](https://github-updater.slack.com). Please [click here for an invite](https://github-updater.herokuapp.com). You will be automatically added to the _#general_ and _#support_ channels. Please take a look at other channels too.
