@@ -4,10 +4,10 @@ A separate git hosted repository may be used for updating Language Packs. This r
 
 Simply add the header `GitHub Languages`, `Bitbucket Languages`, or `GitLab Languages` to the headers of the plugin or theme. The URI for this header are in the same format as for the plugins or themes. You must use the **full URI** for this header.
 
-Example, `GitHub Languages: https://github.com/afragen/github-updater-translations`
+Example, `GitHub Languages: https://github.com/afragen/git-updater-translations`
 
-In order to create your Language Pack repository. You will need to install and use the [Language Pack Maker](https://github.com/afragen/github-updater-language-pack-maker). You will need to follow those directions to create a properly formatted language pack repository. All translation files must be in branch `master`.
+In order to create your Language Pack repository. You will need to install and use the [Language Pack Maker](https://github.com/afragen/language-pack-maker). You will need to follow those directions to create a properly formatted language pack repository. All translation files must be in branch `master`.
 
-See [GitHub Updater Translations](https://github.com/afragen/github-updater-translations) as an example.
+See [Git Updater Translations](https://github.com/afragen/git-updater-translations) as an example.
 
 Many thanks to [Ulrich Pogson](https://github.com/grappler).
