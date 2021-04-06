@@ -1,7 +1,7 @@
 [[https://github.com/afragen/github-updater/blob/master/assets/GitHub_Updater_logo_small.png|alt=Github Updater logo]]
 # Git Updater
 
-## Version 10 is a rebrand and very big update. Things will break.
+## Version 10 is a rebrand and very big update. Things will break. Most notably the images in the wiki are broken until I can update them.
 
 [![Build Status](https://travis-ci.org/afragen/github-updater.svg?branch=develop)](https://travis-ci.org/afragen/github-updater)
 
