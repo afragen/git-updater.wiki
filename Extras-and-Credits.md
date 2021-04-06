@@ -2,7 +2,7 @@
 
 [Local Development](https://wordpress.org/plugins/local-development) now includes the function to denote the git host's icon in the plugin or theme row meta.
 
-You can use the [GitHub Updater Additions](https://github.com/afragen/github-updater-additions) plugin to add plugins or themes that don't contain the proper headers via a JSON file. They can then be updated with GitHub Updater.
+You can use the [Git Updater Additions](https://github.com/afragen/git-updater-additions) plugin to add plugins or themes that don't contain the proper headers via a JSON file. They can then be updated with Git Updater.
 
 ## Credits
 
@@ -20,11 +20,11 @@ GitHub Updater logo by [LogoMajestic](http://www.logomajestic.com).
 
 ## ChangeLog
 
-See [CHANGES.md](https://github.com/afragen/github-updater/blob/develop/CHANGES.md). In your project create a `CHANGES.md` or `CHANGELOG.md` file.
+See [CHANGES.md](https://github.com/afragen/git-updater/blob/develop/CHANGES.md). In your project create a `CHANGES.md` or `CHANGELOG.md` file.
 
 ## Issues
 
-Please log issues on the GitHub at https://github.com/afragen/github-updater/issues
+Please log issues on the GitHub at https://github.com/afragen/git-updater/issues
 
 If you are using a WordPress Multisite installation, the plugin **should** be network activated.
 
