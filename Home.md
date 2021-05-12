@@ -1,9 +1,7 @@
-[[https://github.com/afragen/github-updater/blob/master/assets/GitHub_Updater_logo_small.png|alt=Github Updater logo]]
+[[https://github.com/afragen/github-updater/blob/master/assets/GitUpdater_Logo.png|alt=Git Updater logo]]
 # Git Updater
 
-## Version 10 is a rebrand and very big update. Things will break. Most notably the images in the wiki are broken until I can update them.
-
-[![Build Status](https://travis-ci.org/afragen/github-updater.svg?branch=develop)](https://travis-ci.org/afragen/github-updater)
+## Version 10 is a rebrand and very big update. Things will break.
 
 * Contributors: [Andy Fragen](https://github.com/afragen), [contributors](https://github.com/afragen/github-updater/graphs/contributors)
 * Tags: plugin, theme, update, updater, github, bitbucket, gitlab, gitea, remote install
