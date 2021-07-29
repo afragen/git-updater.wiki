@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [Home](https://git-updater.com)
 * [[General Usage|General Usage]]
 * [[Installation|Installation]]
 * [[Settings|Settings]]
